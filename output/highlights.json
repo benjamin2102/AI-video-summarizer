@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": "04:40",
+    "start_seconds": 280.48,
+    "label": "Well, the first thing it does is plan, right? And so it starts making tasks, it...",
+    "importance_score": 0.6507
+  },
+  {
+    "timestamp": "06:28",
+    "start_seconds": 388.92,
+    "label": "And now I can start adding a files right here to the workspace that the agent ca...",
+    "importance_score": 0.7283
+  },
+  {
+    "timestamp": "09:59",
+    "start_seconds": 599.36,
+    "label": "Now, for the sake of this video, because I want to keep it simple for now, I'm n...",
+    "importance_score": 0.6502
+  },
+  {
+    "timestamp": "12:03",
+    "start_seconds": 723.36,
+    "label": "For every GPT, you need a prompt, you need instructions. And so when I build a v...",
+    "importance_score": 0.6558
+  },
+  {
+    "timestamp": "15:14",
+    "start_seconds": 914.16,
+    "label": "that's also in the project to make sure that you get the brand guidelines right...",
+    "importance_score": 0.7261
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "text": "And now I can start adding a files right here to the workspace that the agent can actually use when making the software, okay? Now once we have made this in the middle right here, I can see the code beam built live. And on the right hand side, you can think of this as the chatbot that you talk to, sort of like the AI that you're actually using, to make the software. And so here is where you actually tell it to action on something. Now right here, you can see that you have the different models.",
+    "start": 388.92,
+    "end": 410.16,
+    "importance_score": 0.7283
+  },
+  {
+    "text": "that's also in the project to make sure that you get the brand guidelines right for the software that you're building. Okay, in case you're wondering how I just spoken in about this, I'm using whisper flow, which is a very good software that I use every single day until my credits run out. So that's it. I'm going to press run. And now we get to see the agent live. So you can see here, it says we analyzegemoni.md",
+    "start": 914.16,
+    "end": 934.56,
+    "importance_score": 0.7261
+  },
+  {
+    "text": "For every GPT, you need a prompt, you need instructions. And so when I build a vibe coded app, when I build an app, which in this case, let's build a finance dashboard, I want to give the GPT, which in this case is the agent, instructions that it needs to follow when making the app. But I also want to give it the brand guidelines of my company to that with this two together, it then gives us a much better output",
+    "start": 723.36,
+    "end": 743.76,
+    "importance_score": 0.6558
+  },
+  {
+    "text": "Well, the first thing it does is plan, right? And so it starts making tasks, it starts making a plan. Sometimes when it does test, it takes screenshots, it takes recordings. And those are things that we call artifacts, which are all stored in our workspace. Okay, so the full project is stored in our workspace. Our full workspace is basically just a folder that you're making in laptop. And all the files that the actual agent is using",
+    "start": 280.48,
+    "end": 301.6,
+    "importance_score": 0.6507
+  },
+  {
+    "text": "Now, for the sake of this video, because I want to keep it simple for now, I'm not going to dive too deep into the actual agents and how they work and actually test them out. But if you want to video on this, you can let me know in the comments down below. I'm happy to do it. But all it is is for every project, every workspace that you have, there's going to be at least one agent working on something. So at least one agent may be working on a software app, or maybe working on the interface",
+    "start": 599.36,
+    "end": 620.4,
+    "importance_score": 0.6502
+  },
+  {
+    "text": "of the software that you're building. But then you can also run a different agent in parallel, so simultaneously at the same time, to be able to have different agents doing different things at the same time when you are making the software. And you do this by starting the conversation, but you can't hear, again, it looks pretty similar to the one we had before, but you're all going to be under the same workspace, and you can add more and more agents here.",
+    "start": 620.4,
+    "end": 640.52,
+    "importance_score": 0.6451
+  },
+  {
+    "text": "so that it uses that one making the app. First thing we want to do here is go to the notion document which has both the system instructions prompt and the brand guidelines. If you want access to this document, you can check it out in the second link down below in my free school community. And once you get on this document, you can simply just copy the system instructions and bring it here and paste it and make sure that you press command S, so you save the file.",
+    "start": 785.72,
+    "end": 806.04,
+    "importance_score": 0.6418
+  },
+  {
+    "text": "like post the message, send the message to an attend, to maybe trigger an automation, or pulling any single data that it wants. And I'm going to show you exactly how you can connect an attend to an integrability as well. To be able to make these softwares come all together. Now the agent itself, when it is creating the software, it does also create artifacts. What this means, and I'll show you exactly, you know, when I actually build it, when I tell the agent, hey, I want a software that is a finance dashboard.",
+    "start": 258.08,
+    "end": 280.48,
+    "importance_score": 0.63
+  },
+  {
+    "text": "compared to what I actually want than what I'm envisioning, compared to if I don't do that. Okay, so the first thing we want to do is I want to go here and I can press new file. So again, these are the files that the agent is going to be using when making the app. So you want to give it context as to what you want it to do. And the file, we name it as Gemini.md. Now, md stands for markdown, which is a type of way that you write things",
+    "start": 743.76,
+    "end": 765.04,
+    "importance_score": 0.6288
+  },
+  {
+    "text": "and you have the edit code that is going to be in the editor. And a good thing is that you can switch between the agent manager and the editor at all times. These are just two different views of the same app. Then you ask yourself, who is actually making the software? Because vibe coding is just you putting a prompt and getting something out of it, getting a software. So the way that it works is that when you describe the task to the agent manager, this sends the request to the actual agent.",
+    "start": 128.32,
+    "end": 149.68,
+    "importance_score": 0.6259
+  },
+  {
+    "text": "and analyze brand guidelines, which is exactly what we wanted to do, right, as context. And so usually I make sure that I have all these things kind of lined out before we make the actual software. All right, so right here on the left, you can see that now it's making the task. So a task is basically a list of steps that it knows, that it just plans, that it needs to do, to be able to get to the outcome, which is a full tested app, right, that works,",
+    "start": 934.56,
+    "end": 956.84,
+    "importance_score": 0.6254
+  },
+  {
+    "text": "This is the VS code looking part, a normal code editor, where you can see your product files. You can actually edit the code manually if you want, and you can run terminal commands right here. But this is essentially the main hub where you can add all the files, you can look at the code that it's doing, and all the different areas that it's actually working on. So again, you as a human, you have to describe the task to the agent manager,",
+    "start": 106.48,
+    "end": 128.32,
+    "importance_score": 0.6249
+  },
+  {
+    "text": "because it actually uses it like a human wood. So you don't have to. And then finally, we have the MCP servers, one of the most powerful features of the integrability when making apps, because this means that you are literally connected to any software that is out there, basically, as long as they have an API. This can be connecting your software to an attend, connecting your software to Slack, to Google Sheets. And so the agent can do things outside of just your code,",
+    "start": 236.4,
+    "end": 258.08,
+    "importance_score": 0.6183
+  },
+  {
+    "text": "because it goes in your browser and acts as if you're going there, which means that it tests on your behalf. And the good thing about this as well is that the agent is autonomous, which means that it does everything on its own, and then it comes back to you for approval. Then you ask yourself, what does the agent use to actually make the software? What I use is three different things. So the first one is the model. Now this is the AI brain. So this is the intelligence powering the actual agent that's making the app for a software.",
+    "start": 169.68,
+    "end": 193.28,
+    "importance_score": 0.6097
+  },
+  {
+    "text": "So you can say hello, let me just put it here. You'll see the agent here, and you can add another one here. Hey, and you start adding more and more agents, which will work simultaneously under the same project and workspace. Okay, I'm just going to delete the conversation right here, and delete this here as well. And this is great because if one agent is doing something,",
+    "start": 640.52,
+    "end": 661.4,
+    "importance_score": 0.6018
+  },
+  {
+    "text": "No. But when I am building software, I don't want to be there. As an I can go get food, I can go get a drink, and so on. And when I come back, I can make sure that it's done. Without me having to answer every single question, and making sure that I'm there for every single step, which is why I always put proceed. But if you're doing something a bit more sensitive, then you might want to have this to request a view, to make sure that the agent always gets your input for every single step. So that right there is the main editor interface.",
+    "start": 494.6,
+    "end": 515.16,
+    "importance_score": 0.5932
+  },
+  {
+    "text": "And the second thing that you do is edit code, which means that you review the work. Hey, you don't actually have to touch the code, but you check if AI did the right thing, and you approve or ask for changes. Now, the good thing about this is that you literally don't have to touch the code. All you have to do is look at the output that it gave you, and if there's something wrong, then you tell the AI, hey, can you edit this part? Now, everything that's within this exact square is the app itself.",
+    "start": 64.08,
+    "end": 85.92,
+    "importance_score": 0.5922
+  },
+  {
+    "text": "here is some sort of document, that outlines the different things that are gonna be within the software, and the plan of action that it needs to use when making the software. Now one feature that I think is really interesting that they actually added, is the ability for you to comment on the plan, and it will use that comment when actually making the software. If I go here to, let's say, apply global styles for base background, I can then comment, and I can say,",
+    "start": 977.24,
+    "end": 999.2,
+    "importance_score": 0.5908
+  },
+  {
+    "text": "are all going to be stored there. So that you end up having different folders in your sort of desktop, right, which all represents different projects. Which again, are files, and also the code that the AI agent built, and the files that it uses to make that code. So now that you understand the basics of how it all flows together and connected each other, let's dive into the actual platform and show you how it works. All right, so the first thing you want to do is you want to be able to download",
+    "start": 301.6,
+    "end": 322.8,
+    "importance_score": 0.5767
+  },
+  {
+    "text": "And here we get the link to your local hosted application. I can press the link, which will take me here. And this will be the full vibe coded app that we just built. We have the dashboard, we have transactions, we have wallet and we have goals. So dashboard will have to the balance, the little income, expenses, savings. We can have my cards, total income, so all the dashboards, the budget, we have monthly spending limits, recent transactions,",
+    "start": 1190.12,
+    "end": 1212.4,
+    "importance_score": 0.5726
+  },
+  {
+    "text": "And what it means is that you now basically have the ability to connect to any software that you want in this list. But also, if you press manage MPC servers, you can also press this button right here, which is view, raw configuration, and you can add your own API, which you are going to do when you're connecting any time to integrity. And now that we're done with this, we can press open agent manager, and this will take us to the agent manager right here.",
+    "start": 577.92,
+    "end": 599.36,
+    "importance_score": 0.5719
+  },
+  {
+    "text": "So the agent will execute the task directly. This is used for simple tasks that can be completely faster. So if you are making a software, you typically want to have it on planning mode. To make sure that you're all good. Now, one thing that you do want to do is you want to make sure that the agent, when it's making a software, it doesn't have to ask you every single time if this is right or if this is wrong, right? Because it can be overloading, especially when you're making something a bit more complex. You don't want to get questions all the time.",
+    "start": 453.64,
+    "end": 474.48,
+    "importance_score": 0.5713
+  },
+  {
+    "text": "The first thing you want to do is you want to open folder, and you want to name a folder in your computer. You can name this, finance dashboard, dashboard right here. Create, and you want to press open. So this is where we'll be adding all the files that we need. Now, for every vibe coded app, you can think of it as a GPT, where a GPT maybe does a specific function. In this case, the GPT builds you an app.",
+    "start": 702.2,
+    "end": 723.36,
+    "importance_score": 0.5674
+  },
+  {
+    "text": "Everything here is what antigravity gives you natively. And so here, as a human, you describe the task to the agent manager. Now, the agent manager, think of it as mission control. It's where you're going to type your task or request to the actual AI, it's where you're going to see your conversation history, so the actual inbox, and it's where you watch what the agent is doing right here. So this is the manager for all the agents. Then, on the other side, we have the editor.",
+    "start": 85.92,
+    "end": 106.48,
+    "importance_score": 0.5658
+  },
+  {
+    "text": "that again, it's going to use this context. And I want to go here. I want to make sure that this is planning. I want to make sure that this is Gemini 3 Pro because I care about the looks. And right here, I can say, I want you to go to the Gemini.md file that's in the project. And I want you to follow, like, actually read the prompt thoroughly and make sure you follow the prompt step by step and build out the software that I want you to build. And also, when you do build a software, I also want you to look at the brand guidelines.md file",
+    "start": 891.4,
+    "end": 914.16,
+    "importance_score": 0.5631
+  },
+  {
+    "text": "And lastly, from the editor settings, we also have the customization and MPC servers. I'm not going to dive into this in specific. I'm going to dive into this later on. But customization is basically when you want to make the agent better, you can also add more rules, and I guess more files, that you can just always reference. And MPC servers, if you press on here, you can then look for the MPC server. Now, MPC stands for model context protocol.",
+    "start": 557.16,
+    "end": 577.92,
+    "importance_score": 0.5582
+  },
+  {
+    "text": "It just finished phase three. It's then going to phase four, feature implementation, and it's walking you through exactly step by step what it's doing. And as you can see, I can see you just go off, have dinner, or have a drink, and when I come back, and maybe in five to 10 minutes, it will all be done. But of course, there are times where it starts asking you questions as to whether this is right, whether this is wrong, and you have to be there to give some input.",
+    "start": 1065.12,
+    "end": 1085.56,
+    "importance_score": 0.5566
+  },
+  {
+    "text": "would be run and debug, in case something is wrong with the code, and you want to debug it. Debug just means fixing the code. You can see everything here. And then finally, we have extensions, which you can think of the app store for integrity, which means that you can get these different apps and connect them to the software to be able to add functionalities. Now, something that we're actually going to use when making the software, but something that you could do to add more things over time.",
+    "start": 536.84,
+    "end": 557.16,
+    "importance_score": 0.5557
+  },
+  {
+    "text": "And this right here is the AI worker. When you give a task, the agent plans, so it figures out what steps it takes, it codes, so it writes the actual code, so you don't have to. And then it runs, which means that it executes terminal commands. So it starts taking action on what it needs to do. And finally, it also tests, so it opens the browser to check if it actually works, which is a beautiful thing about anti-gravity,",
+    "start": 149.68,
+    "end": 169.68,
+    "importance_score": 0.555
+  },
+  {
+    "text": "we can set goals as well. In this case, we have a vacation fund, but you can then add more and more goals. Overall, from that one prompt, and there's two pieces of information that we gave it, which is a brand guidelines and the Gemini.md, which is the full system instructions. It was able to build this full working, vibe-quoted app, then we can now host on Versel, so we can now import it into GitHub,",
+    "start": 1233.88,
+    "end": 1254.0,
+    "importance_score": 0.5432
+  },
+  {
+    "text": "to receive data, or to actually send data. For whatever reason you want it to. In case you wanted to build an automation, I run any sort of app that you're building. So as I mentioned before, I'm going to leave all the resources in the second link down below, the actual prompts that I use to make the vibe coded apps. You can copy and paste them for yourself, in my free school community. And now I hope you understand the anti-gravity, at least the basics and the fundamentals, but also how to build a vibe coded app step by step,",
+    "start": 1421.2,
+    "end": 1444.4,
+    "importance_score": 0.5423
+  },
+  {
+    "text": "And then GPT is more for everyday tasks. It's more fast and easy. Then we have the browser. Now the browser is a built-in Chrome browser, right? The agent can literally open websites here. It can click buttons, it can fill out forms, it can take screenshots, it can record videos of what it's doing, which is exactly one of the big differences between the integrability and the lovable remote. And this is how it's going to test your app,",
+    "start": 216.24,
+    "end": 236.4,
+    "importance_score": 0.5409
+  },
+  {
+    "text": "but it's all gonna be stored under the same project, and we still have brand guidelines, and we still have jemeni.md. And so all of these are gonna be stored in that specific folder project that we mentioned that we made. And if I go back to task, I can see that now, it finished phase one, it finished phase two, it finished phase three, and it's going through one step by step. It's great because I got to see exactly the whole thing behind what it's doing and why it's doing it.",
+    "start": 1043.48,
+    "end": 1065.12,
+    "importance_score": 0.5311
+  },
+  {
+    "text": "view transaction history, manage cards and track spending against budget limits. Navigation structures, we have the top navigation tabs, the header elements, the dashboard page, we have card one, card two, income expense, so those savings. So very detailed prompt, expanding exactly what I want inside the software. Okay, the more explicit you are with the instructions, the better it is. Because yes, these software are amazing",
+    "start": 828.24,
+    "end": 850.4,
+    "importance_score": 0.5216
+  },
+  {
+    "text": "I can copy this, I can then bring it back, I can paste it here, and now I can go to file save. And if I go to manage MCPs, I can refresh the MCPs, and I should be able to see the N10 MCP connected to our account. Fast, quick, and easy. Now, what does this actually do? Well, when you're making the vibe coded apps, or vibe coded anything, you can now connect, so you can tune into N10,",
+    "start": 1400.4,
+    "end": 1421.2,
+    "importance_score": 0.511
+  },
+  {
+    "text": "And the same thing with brand guidelines. Go back here and you copy and then you paste here. Command S. So first thing is the instructions. So we say build a personal finance dashboard. And by the way, these asterisk here are just bolding the text, right? So it recognizes that that's one of the most important parts of that sentence. For tracking income expenses, savings and budget, this app allows users to monitor their financial health,",
+    "start": 806.04,
+    "end": 828.24,
+    "importance_score": 0.5062
+  },
+  {
+    "text": "which is exactly what we wanted to do. And so now we'll go through step one, step two, step three, step four, and step five. It's basically like a software engineer when they have to make some sort of software, they will set up a plan that they have to follow, and this will be the task that it needs to do. Now in terms of the plan to be able to build this, we have the implementation plan, which is just made as well. And the implementation plan will be some sort of plan,",
+    "start": 956.84,
+    "end": 977.24,
+    "importance_score": 0.5024
+  },
+  {
+    "text": "And finally, I'm going to build a complete application right here in front of you so you can see the entire process step by step. And in case you don't know who I am, my name is Michele and I've scaled my own AI agency to six figures in 14 months, helping over 50 businesses to implement AI and automations, and to over 20,000 people in the process. All starting with zero technical knowledge. With that being said, let's dive in.",
+    "start": 22.48,
+    "end": 44.0,
+    "importance_score": 0.5009
+  },
+  {
+    "text": "two different types of conversation modes. We have planning, we have fast. And what it is in a very easy way is that when you tell the agent to do something, so let's say you tell it to make a software. Do you want the agent to plan before executing the tasks, which is planning before executing the task? Well, yes, I do. I want to see exactly how it plans throughout the actual way of making a software, so that if anything goes wrong, I'm there. Okay? On the other hand, we have fast.",
+    "start": 431.4,
+    "end": 453.64,
+    "importance_score": 0.5009
+  },
+  {
+    "text": "All right, so this here is a diagram that shows you exactly how Antigravity actually works from top to bottom. The first thing is you. So you are an individual, you're a human, that do two different things. The first thing is describe the task, which means that you describe to the actual agent, what it is that you want, whether you want to fix a bug, whether you want to build a to-do app, whether you want to build a finance dashboard.",
+    "start": 44.0,
+    "end": 64.08,
+    "importance_score": 0.4888
+  },
+  {
+    "text": "and so now it knows that we commented, and it will start maybe iterating that feedback, that we give it, when making the actual interface. As you can see here as well, while I was talking, it made different files. So these are all part of the same sort of software. And while I was talking, it actually started making the different files here. So these are the artifacts that I'm talking about. This is all code, that we're not gonna understand,",
+    "start": 1020.48,
+    "end": 1043.48,
+    "importance_score": 0.4864
+  },
+  {
+    "text": "which means that you're now ahead of most people who are using these kind of software. And if you're looking to work with me one to one, to be able to start your AAC, then left the link down below, which is a quick video walking you through exactly the details of how it works. And check out this video up here, where I show you exactly how you can build autonomous AACents and workflows just by using the one and only Cloud Code. With that being said, I hope you found value from this video,",
+    "start": 1444.4,
+    "end": 1465.8,
+    "importance_score": 0.4846
+  },
+  {
+    "text": "of the whole dashboard to make sure that it all flows together and it does everything. Now this basically replaces the job of someone having to build a software and testing it out and see if it works and debug it and so on. Now is it to a place where it can replace a full software engineers role? Probably not now yet, but it will be in a place where it would just because it will pretty much do the whole process from the ideation",
+    "start": 1128.2,
+    "end": 1149.8,
+    "importance_score": 0.4844
+  },
+  {
+    "text": "all the different things that it uses to make the actual software will be stored in one place, and that's gonna be that folder, which is the workspace. And when you open this folder, so let's say we open it up, we cut in your folder, and we name it test and intent. We can create this, and now I can open it, and then I can put, yes, I trust the authors. And right here, I can see that we have opened a workspace.",
+    "start": 364.76,
+    "end": 388.92,
+    "importance_score": 0.4808
+  },
+  {
+    "text": "So you can use Gemini3Pro, which is Google's. Then you can use Cloud, which is on Thropics and GPT, which is OpenAI's. So different brains have the same agent. So you can just choose which one works better for you. Now typically Gemini3 is best for creating, you know, nice looking frontends. Frontends is just like the way that the software looks. Then we have Cloud, which is more back-end stuff, so more, you know, running the actual code and getting sophisticated with that.",
+    "start": 193.28,
+    "end": 216.24,
+    "importance_score": 0.4698
+  },
+  {
+    "text": "hey, you're using different things too much, you're basically, you're running to putting too much information to the system, and you're giving too many tasks to do at the same time, you have to slow down. And in that case, you would have to upgrade, or you have to wait five days. Okay, bear that in mind when you are building this. Maybe it wasn't a thing two weeks ago, but it is now. All right, so now onto the font part, which is actually building the vibe coded app step by step.",
+    "start": 681.96,
+    "end": 702.2,
+    "importance_score": 0.469
+  },
+  {
+    "text": "Google's new AI coding tool, Antigravity, has completely changed the way that we're now able to build applications and software is just by using a single prompt. But the problem is that most tutorials that you see out there on YouTube get way to technical and completely skip the basics of how it all works. And so in this video, I'm going to show you exactly what Antigravity is and how it actually works. I'm going to reveal 10 hidden features that separate beginners from the pros.",
+    "start": 0.0,
+    "end": 22.48,
+    "importance_score": 0.4672
+  },
+  {
+    "text": "so computer can, you know, they can look at the hierarchy of text. Anyone would be hashtag, heading tool be two hashtags and so on, right? That way then understands the hierarchy of text. So that's going to be for this system instructions. And then we want to create a new file, which is going to be called brand guidelines.md. And this is going to be the file where we add the brand guidelines for our brand",
+    "start": 765.04,
+    "end": 785.72,
+    "importance_score": 0.4655
+  },
+  {
+    "text": "and building software, but they're only as good as the instructions that you tell them to. Because that's say you had a user in both, really fast guy, right? But if you put him in a race, you need to run left, hit one on left and you lose it. Why? Because of the instructions. Okay, so it's not about the powerful and so you want to make sure that your instructions are dulled in, which is why this prompt is very, very detailed. And that's going to be for the system instructions. And then we have brand guidelines.",
+    "start": 850.4,
+    "end": 870.52,
+    "importance_score": 0.4565
+  },
+  {
+    "text": "and from GitHub, you actually host it on the web using Versel, so that you can actually start using it right away. And now you may be asking yourself, but what if my vibe-quoted app just doesn't work, or maybe it's some feature that I press, it doesn't do what I wanted to do. Well, in this case, let's say we have, welcome back Alex, of course, my name is Null Alex. I can go here to the antiquity, and I can say, hey, on the first page in the dashboard,",
+    "start": 1254.0,
+    "end": 1275.24,
+    "importance_score": 0.4512
+  },
+  {
+    "text": "Right, so you just finished the phase four, feature implementation, and I'm having fun actually looking at what it's doing, and so on. Not that I understand most of it, but you know, still nice to look at. So now it's said that it finished phase five as well. So we had phase one until phase five. And there's only two things that I want to show you. The first thing is me telling it, hey, can you actually test it on the browser and make sure everything is working right?",
+    "start": 1085.56,
+    "end": 1106.6,
+    "importance_score": 0.4446
+  },
+  {
+    "text": "So this is the brain, Gemini3Pro, low, flash, sonnet, sonnet here, and GPD as well. Again, Gemini3Pro is great when you're building web apps, just because it is very good to make it visually appealing. What Cloud Opus 4.5 is something that, you know, you actually use when you're making something that's a bit more complex when you're making software, and then finally GPD for, you know, easier tasks as well. And then on the left hand side, you can see that we have",
+    "start": 410.16,
+    "end": 431.4,
+    "importance_score": 0.4421
+  },
+  {
+    "text": "make sure that the background is clean, and it's very neutral, and it's nothing crazy. I can press add a comment, and now, I press review, and now it will be using that exact comment when it's making the actual software. Press your view, I can press submit, so if I move myself on the left hand side, you can see here that it said pending comment here, comment it on the implementation plan,",
+    "start": 999.2,
+    "end": 1020.48,
+    "importance_score": 0.4373
+  },
+  {
+    "text": "So the three different components to it. There is one component here at the left hand side. There is a second, which is the middle, and then the third one, which is here. Now this is what we called editor. So we edit the actual things. All right, so on the left hand side, we have the open folder. So this is where we get to make the folder which is gonna be on stored in our MacBook or our computer. Why? It's because all the artifacts, which is all the files, the whole code,",
+    "start": 344.36,
+    "end": 364.76,
+    "importance_score": 0.4287
+  },
+  {
+    "text": "and it takes a bit longer, you can start working on the next task at the same time. Now talking about running different agents altogether, there's a concept of pricing and context window length. What that means is that yes, antiquity is free, but at the same time, there are limits to how much power, how much context you're giving the agent, and how many agents you can run altogether, because you can run into rate limits, which means that it's telling you,",
+    "start": 661.4,
+    "end": 681.96,
+    "importance_score": 0.4285
+  },
+  {
+    "text": "Now, on the left hand side, you can also see that we have code search, we have source control, run and debug, or more explorer and extensions. Now, code search is when you want to find something within the code. I don't typically use this, neither are you, to be honest, especially when you're not a coder, which is fine. Then we have source control, we have run and debug, and we have run more explorer. Three things that I don't really use, the main one that you're going to use out of this three",
+    "start": 515.16,
+    "end": 536.84,
+    "importance_score": 0.41
+  },
+  {
+    "text": "to the implementation to the planning, to the debugging, to the testing, it will do everything on its own. Now it's that CID that I've tested the application in the browser and everything is working correctly. I've included a recording of the verification session in the walkthrough, which I can open. If I go down here, I can see that in the walkthrough which is one file in the artifacts, it gives us the video of it testing.",
+    "start": 1149.8,
+    "end": 1169.84,
+    "importance_score": 0.41
+  },
+  {
+    "text": "But so you have everything here all at the same time, which is pretty nuts to see if you can be honest. So you get to see the whole testing process that it went through onto X pretty much. And the last step is actually testing it on our browser to make sure that it does work. Like I can say, can you give me the link and actually host it locally? So I can press the link and it takes me to my browser directly and press go.",
+    "start": 1169.84,
+    "end": 1190.12,
+    "importance_score": 0.3999
+  },
+  {
+    "text": "the actual software on your MacBook. And so you can either download from Mac OS here or you can press download here, and it'll take you to a page where you can download it for Windows, Linux, and Mac OS as well. Once you've downloaded the software, you will get on a page that looks like this. Now it might seem a bit complex because it starts showing you folders, manage, repository. It looks a bit techy here and there, but it actually is very easy to understand.",
+    "start": 322.8,
+    "end": 344.36,
+    "importance_score": 0.3921
+  },
+  {
+    "text": "which are great. I can go to transactions, I can add a transaction, I could do before I can press income, let's say I do 100,000, I can do AI agency. Category will be, let's just do education, I can press save transaction, if I go to dashboard, I can now see that the total balance is 100,000, 4000. So we can see that it did work. In the wallet, we have our cards and for goals,",
+    "start": 1212.4,
+    "end": 1233.88,
+    "importance_score": 0.3896
+  },
+  {
+    "text": "Yeah, just test it and let me know if everything's all right. I can press go. And now what it's doing is it's going into the actual local host, right, launch in browser, which will be right here. And now it's trying to launch the application onto our browser to make sure that it test and make sure that everything's good. You can see the blue borders on the left. You can see that it's saying getting D1. So it's just testing things. And now it's going to test the different functionalities",
+    "start": 1106.6,
+    "end": 1128.2,
+    "importance_score": 0.388
+  },
+  {
+    "text": "that are made, you can always go back here and you can press this little arrow, which means undo changes up to this point, which basically goes back to the way that the software was before you asked for the change. And the final feature that I want to show you and how to set up is the MCP. Because now I'm back here on a default setting, I can go up here to the MCP servers, I can then go to manage MCP, and now I want to connect N10 to N10 to N2Gravity.",
+    "start": 1337.84,
+    "end": 1357.96,
+    "importance_score": 0.3828
+  },
+  {
+    "text": "And so the way to change that is you want to go to these settings on the top, you want to go to open anti-gravity user settings, and then right here on agent, you'll be able to see that this will be turned on. So you want to turn off, and you want to make sure that the review policy is turned to always proceed, and terminal command auto execution is turned to always proceed. Now, is this the safest thing to do?",
+    "start": 474.48,
+    "end": 494.6,
+    "importance_score": 0.3456
+  },
+  {
+    "text": "in the dashboard to Mikael, if I go here to the dashboard, I can see that the dashboard changed just a tiny bit from the one that we had before. They added some stuff on the left, they added the, I've been on the right, I think it actually looks better than before, it looks more concrete. And now it made sure that the names is Mikael, and it's not Alex, even down on the cards here, and it's great for us because it actually made it more concrete. But if in case you don't actually like the changes",
+    "start": 1316.48,
+    "end": 1337.84,
+    "importance_score": 0.3339
+  },
+  {
+    "text": "Because if I search here N10, nothing actually comes up. So we have to do a, but we call it custom API call, or a custom sort of MCP configuration. Once you get to the manage MCP servers on the top here, you will have this page that looks like this. I want to put this here, and you want to press on the view raw config. Okay, so that you have something that looks like this, which is empty.",
+    "start": 1357.96,
+    "end": 1378.84,
+    "importance_score": 0.3241
+  },
+  {
+    "text": "it says welcome back Alex. My name is Null Alex, my name is Mikael. I got this spelling wrong, but actually it doesn't. So there you go. I'm gonna press go, and now what it should do is it should update the actual app. In this case, if yours is a feature, so if it doesn't add the transactions, you can say, hey, I've tried to add the transactions, it doesn't work, what is it not work? And it will run through the whole process again,",
+    "start": 1275.24,
+    "end": 1296.12,
+    "importance_score": 0.3085
+  },
+  {
+    "text": "So here I put brand name, jam solutions, and then we have the logo usage, the logo don'ts, then we have primary colors, dark blue, what kind of actual color to be one inside, second colors, neutral colors, typography, UI elements, so a bunch of things that I want according to my brand and my agency. Then we also have tone of voice and contact as well. Okay, so these are two different things",
+    "start": 870.52,
+    "end": 891.4,
+    "importance_score": 0.2973
+  },
+  {
+    "text": "it will iterate based on your feedback again, you're editing the actual back query app, to be able to fix it, or you could as well, go to the actual review, go across whatever you doesn't work, so in this case, transactions, and then you can leave a comment, say, hey, transactions doesn't work, and you can add a comment here. And then it will use that comment to be able to make those changes. All right, so after waiting for the change",
+    "start": 1296.12,
+    "end": 1316.48,
+    "importance_score": 0.2451
+  },
+  {
+    "text": "What you want to do now is you want to go to N10. So let's go here to N10. You want to go down to the settings, and you want to go to MCP access. And you want to make sure that you go to the access token, make sure to refresh the access token, and you can press here, and now you will see the JSON file. Make sure not to share the JSON file with anyone, because then you'll be able to use your account.",
+    "start": 1378.84,
+    "end": 1400.4,
+    "importance_score": 0.2379
+  },
+  {
+    "text": "and I'll see you in the next one.",
+    "start": 1465.8,
+    "end": 1467.4,
+    "importance_score": 0.1144
+  }
+]

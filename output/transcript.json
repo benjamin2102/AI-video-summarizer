@@ -1,0 +1,3577 @@
+[
+  {
+    "text": "Google's new AI coding tool, Antigravity, has completely changed the way that we're now able to build applications",
+    "start": 0.0,
+    "end": 5.76
+  },
+  {
+    "text": "and software is just by using a single prompt.",
+    "start": 5.76,
+    "end": 8.24
+  },
+  {
+    "text": "But the problem is that most tutorials that you see out there on YouTube get way to technical",
+    "start": 8.24,
+    "end": 12.08
+  },
+  {
+    "text": "and completely skip the basics of how it all works.",
+    "start": 12.08,
+    "end": 14.64
+  },
+  {
+    "text": "And so in this video, I'm going to show you exactly what Antigravity is and how it actually works.",
+    "start": 14.64,
+    "end": 19.04
+  },
+  {
+    "text": "I'm going to reveal 10 hidden features that separate beginners from the pros.",
+    "start": 19.04,
+    "end": 22.48
+  },
+  {
+    "text": "And finally, I'm going to build a complete application right here in front of you",
+    "start": 22.48,
+    "end": 26.32
+  },
+  {
+    "text": "so you can see the entire process step by step.",
+    "start": 26.32,
+    "end": 28.72
+  },
+  {
+    "text": "And in case you don't know who I am, my name is Michele and I've scaled my own AI agency",
+    "start": 28.72,
+    "end": 32.72
+  },
+  {
+    "text": "to six figures in 14 months, helping over 50 businesses to implement AI and automations,",
+    "start": 32.72,
+    "end": 37.84
+  },
+  {
+    "text": "and to over 20,000 people in the process.",
+    "start": 37.84,
+    "end": 40.16
+  },
+  {
+    "text": "All starting with zero technical knowledge.",
+    "start": 40.16,
+    "end": 42.48
+  },
+  {
+    "text": "With that being said, let's dive in.",
+    "start": 42.48,
+    "end": 44.0
+  },
+  {
+    "text": "All right, so this here is a diagram that shows you exactly how Antigravity actually works",
+    "start": 44.0,
+    "end": 47.84
+  },
+  {
+    "text": "from top to bottom.",
+    "start": 47.84,
+    "end": 48.8
+  },
+  {
+    "text": "The first thing is you.",
+    "start": 48.8,
+    "end": 50.4
+  },
+  {
+    "text": "So you are an individual, you're a human, that do two different things.",
+    "start": 50.4,
+    "end": 53.76
+  },
+  {
+    "text": "The first thing is describe the task, which means that you describe to the actual agent,",
+    "start": 53.76,
+    "end": 57.84
+  },
+  {
+    "text": "what it is that you want, whether you want to fix a bug, whether you want to build",
+    "start": 58.16,
+    "end": 61.6
+  },
+  {
+    "text": "a to-do app, whether you want to build a finance dashboard.",
+    "start": 61.6,
+    "end": 64.08
+  },
+  {
+    "text": "And the second thing that you do is edit code, which means that you review the work.",
+    "start": 64.08,
+    "end": 67.76
+  },
+  {
+    "text": "Hey, you don't actually have to touch the code, but you check if AI did the right thing,",
+    "start": 67.76,
+    "end": 71.44
+  },
+  {
+    "text": "and you approve or ask for changes.",
+    "start": 71.44,
+    "end": 73.36
+  },
+  {
+    "text": "Now, the good thing about this is that you literally don't have to touch the code.",
+    "start": 73.36,
+    "end": 76.32
+  },
+  {
+    "text": "All you have to do is look at the output that it gave you, and if there's something wrong,",
+    "start": 76.32,
+    "end": 79.44
+  },
+  {
+    "text": "then you tell the AI, hey, can you edit this part?",
+    "start": 79.44,
+    "end": 82.0
+  },
+  {
+    "text": "Now, everything that's within this exact square is the app itself.",
+    "start": 82.0,
+    "end": 85.92
+  },
+  {
+    "text": "Everything here is what antigravity gives you natively.",
+    "start": 86.0,
+    "end": 88.24
+  },
+  {
+    "text": "And so here, as a human, you describe the task to the agent manager.",
+    "start": 88.24,
+    "end": 91.92
+  },
+  {
+    "text": "Now, the agent manager, think of it as mission control.",
+    "start": 91.92,
+    "end": 94.48
+  },
+  {
+    "text": "It's where you're going to type your task or request to the actual AI,",
+    "start": 94.48,
+    "end": 97.28
+  },
+  {
+    "text": "it's where you're going to see your conversation history,",
+    "start": 97.28,
+    "end": 98.96
+  },
+  {
+    "text": "so the actual inbox, and it's where you watch what the agent is doing right here.",
+    "start": 98.96,
+    "end": 102.4
+  },
+  {
+    "text": "So this is the manager for all the agents.",
+    "start": 102.4,
+    "end": 104.24
+  },
+  {
+    "text": "Then, on the other side, we have the editor.",
+    "start": 104.24,
+    "end": 106.48
+  },
+  {
+    "text": "This is the VS code looking part, a normal code editor,",
+    "start": 106.48,
+    "end": 109.36
+  },
+  {
+    "text": "where you can see your product files.",
+    "start": 109.36,
+    "end": 110.88
+  },
+  {
+    "text": "You can actually edit the code manually if you want,",
+    "start": 111.6,
+    "end": 114.08
+  },
+  {
+    "text": "and you can run terminal commands right here.",
+    "start": 114.64,
+    "end": 116.48
+  },
+  {
+    "text": "But this is essentially the main hub where you can add all the files,",
+    "start": 116.48,
+    "end": 118.88
+  },
+  {
+    "text": "you can look at the code that it's doing,",
+    "start": 119.76,
+    "end": 121.44
+  },
+  {
+    "text": "and all the different areas that it's actually working on.",
+    "start": 121.44,
+    "end": 124.4
+  },
+  {
+    "text": "So again, you as a human, you have to describe the task to the agent manager,",
+    "start": 124.4,
+    "end": 128.32
+  },
+  {
+    "text": "and you have the edit code that is going to be in the editor.",
+    "start": 128.32,
+    "end": 130.96
+  },
+  {
+    "text": "And a good thing is that you can switch between the agent manager and the editor at all times.",
+    "start": 130.96,
+    "end": 134.8
+  },
+  {
+    "text": "These are just two different views of the same app.",
+    "start": 134.8,
+    "end": 137.12
+  },
+  {
+    "text": "Then you ask yourself, who is actually making the software?",
+    "start": 137.12,
+    "end": 139.36
+  },
+  {
+    "text": "Because vibe coding is just you putting a prompt and getting something out of it,",
+    "start": 139.36,
+    "end": 142.32
+  },
+  {
+    "text": "getting a software.",
+    "start": 142.32,
+    "end": 143.36
+  },
+  {
+    "text": "So the way that it works is that when you describe the task to the agent manager,",
+    "start": 143.36,
+    "end": 147.12
+  },
+  {
+    "text": "this sends the request to the actual agent.",
+    "start": 147.12,
+    "end": 149.68
+  },
+  {
+    "text": "And this right here is the AI worker.",
+    "start": 149.68,
+    "end": 151.76
+  },
+  {
+    "text": "When you give a task, the agent plans,",
+    "start": 151.76,
+    "end": 154.24
+  },
+  {
+    "text": "so it figures out what steps it takes, it codes,",
+    "start": 154.24,
+    "end": 156.96
+  },
+  {
+    "text": "so it writes the actual code, so you don't have to.",
+    "start": 156.96,
+    "end": 158.88
+  },
+  {
+    "text": "And then it runs, which means that it executes terminal commands.",
+    "start": 158.88,
+    "end": 161.44
+  },
+  {
+    "text": "So it starts taking action on what it needs to do.",
+    "start": 161.44,
+    "end": 164.0
+  },
+  {
+    "text": "And finally, it also tests, so it opens the browser to check if it actually works,",
+    "start": 164.0,
+    "end": 167.84
+  },
+  {
+    "text": "which is a beautiful thing about anti-gravity,",
+    "start": 167.84,
+    "end": 169.68
+  },
+  {
+    "text": "because it goes in your browser and acts as if you're going there,",
+    "start": 169.76,
+    "end": 173.2
+  },
+  {
+    "text": "which means that it tests on your behalf.",
+    "start": 173.2,
+    "end": 174.96
+  },
+  {
+    "text": "And the good thing about this as well is that the agent is autonomous,",
+    "start": 174.96,
+    "end": 177.84
+  },
+  {
+    "text": "which means that it does everything on its own,",
+    "start": 177.84,
+    "end": 179.76
+  },
+  {
+    "text": "and then it comes back to you for approval.",
+    "start": 179.76,
+    "end": 181.68
+  },
+  {
+    "text": "Then you ask yourself, what does the agent use to actually make the software?",
+    "start": 181.68,
+    "end": 184.72
+  },
+  {
+    "text": "What I use is three different things.",
+    "start": 184.72,
+    "end": 186.16
+  },
+  {
+    "text": "So the first one is the model.",
+    "start": 186.16,
+    "end": 187.84
+  },
+  {
+    "text": "Now this is the AI brain.",
+    "start": 187.84,
+    "end": 189.2
+  },
+  {
+    "text": "So this is the intelligence powering the actual agent that's making the app for a software.",
+    "start": 189.2,
+    "end": 193.28
+  },
+  {
+    "text": "So you can use Gemini3Pro, which is Google's.",
+    "start": 193.28,
+    "end": 196.0
+  },
+  {
+    "text": "Then you can use Cloud, which is on Thropics and GPT, which is OpenAI's.",
+    "start": 196.0,
+    "end": 199.44
+  },
+  {
+    "text": "So different brains have the same agent.",
+    "start": 199.76,
+    "end": 201.76
+  },
+  {
+    "text": "So you can just choose which one works better for you.",
+    "start": 201.76,
+    "end": 204.16
+  },
+  {
+    "text": "Now typically Gemini3 is best for creating, you know,",
+    "start": 204.16,
+    "end": 207.76
+  },
+  {
+    "text": "nice looking frontends.",
+    "start": 207.76,
+    "end": 208.96
+  },
+  {
+    "text": "Frontends is just like the way that the software looks.",
+    "start": 208.96,
+    "end": 211.04
+  },
+  {
+    "text": "Then we have Cloud, which is more back-end stuff,",
+    "start": 211.04,
+    "end": 212.96
+  },
+  {
+    "text": "so more, you know, running the actual code and getting sophisticated with that.",
+    "start": 212.96,
+    "end": 216.24
+  },
+  {
+    "text": "And then GPT is more for everyday tasks.",
+    "start": 216.24,
+    "end": 218.32
+  },
+  {
+    "text": "It's more fast and easy.",
+    "start": 218.32,
+    "end": 219.68
+  },
+  {
+    "text": "Then we have the browser.",
+    "start": 219.68,
+    "end": 221.04
+  },
+  {
+    "text": "Now the browser is a built-in Chrome browser, right?",
+    "start": 221.04,
+    "end": 223.84
+  },
+  {
+    "text": "The agent can literally open websites here.",
+    "start": 223.84,
+    "end": 226.08
+  },
+  {
+    "text": "It can click buttons, it can fill out forms,",
+    "start": 226.08,
+    "end": 227.76
+  },
+  {
+    "text": "it can take screenshots, it can record videos of what it's doing,",
+    "start": 228.24,
+    "end": 230.64
+  },
+  {
+    "text": "which is exactly one of the big differences between",
+    "start": 230.64,
+    "end": 232.64
+  },
+  {
+    "text": "the integrability and the lovable remote.",
+    "start": 232.64,
+    "end": 234.48
+  },
+  {
+    "text": "And this is how it's going to test your app,",
+    "start": 234.48,
+    "end": 236.4
+  },
+  {
+    "text": "because it actually uses it like a human wood.",
+    "start": 236.4,
+    "end": 238.48
+  },
+  {
+    "text": "So you don't have to.",
+    "start": 238.48,
+    "end": 239.28
+  },
+  {
+    "text": "And then finally, we have the MCP servers,",
+    "start": 239.28,
+    "end": 241.04
+  },
+  {
+    "text": "one of the most powerful features of the integrability when making apps,",
+    "start": 241.04,
+    "end": 244.4
+  },
+  {
+    "text": "because this means that you are literally connected to any software that is out there,",
+    "start": 244.4,
+    "end": 248.96
+  },
+  {
+    "text": "basically, as long as they have an API.",
+    "start": 248.96,
+    "end": 250.4
+  },
+  {
+    "text": "This can be connecting your software to an attend,",
+    "start": 250.4,
+    "end": 252.64
+  },
+  {
+    "text": "connecting your software to Slack, to Google Sheets.",
+    "start": 252.64,
+    "end": 254.8
+  },
+  {
+    "text": "And so the agent can do things outside of just your code,",
+    "start": 254.88,
+    "end": 258.08
+  },
+  {
+    "text": "like post the message, send the message to an attend,",
+    "start": 258.08,
+    "end": 260.16
+  },
+  {
+    "text": "to maybe trigger an automation,",
+    "start": 260.16,
+    "end": 261.84
+  },
+  {
+    "text": "or pulling any single data that it wants.",
+    "start": 261.84,
+    "end": 263.76
+  },
+  {
+    "text": "And I'm going to show you exactly how you can connect an attend",
+    "start": 263.76,
+    "end": 266.08
+  },
+  {
+    "text": "to an integrability as well.",
+    "start": 266.08,
+    "end": 267.12
+  },
+  {
+    "text": "To be able to make these softwares come all together.",
+    "start": 267.12,
+    "end": 269.04
+  },
+  {
+    "text": "Now the agent itself, when it is creating the software,",
+    "start": 269.04,
+    "end": 271.6
+  },
+  {
+    "text": "it does also create artifacts.",
+    "start": 272.16,
+    "end": 273.92
+  },
+  {
+    "text": "What this means, and I'll show you exactly,",
+    "start": 273.92,
+    "end": 275.28
+  },
+  {
+    "text": "you know, when I actually build it,",
+    "start": 275.28,
+    "end": 276.8
+  },
+  {
+    "text": "when I tell the agent, hey, I want a software that is a finance dashboard.",
+    "start": 276.8,
+    "end": 280.48
+  },
+  {
+    "text": "Well, the first thing it does is plan,",
+    "start": 280.48,
+    "end": 282.48
+  },
+  {
+    "text": "right?",
+    "start": 282.48,
+    "end": 282.72
+  },
+  {
+    "text": "And so it starts making tasks,",
+    "start": 282.72,
+    "end": 284.48
+  },
+  {
+    "text": "it starts making a plan.",
+    "start": 284.72,
+    "end": 285.92
+  },
+  {
+    "text": "Sometimes when it does test, it takes screenshots,",
+    "start": 285.92,
+    "end": 287.84
+  },
+  {
+    "text": "it takes recordings.",
+    "start": 287.84,
+    "end": 288.88
+  },
+  {
+    "text": "And those are things that we call artifacts,",
+    "start": 288.88,
+    "end": 291.12
+  },
+  {
+    "text": "which are all stored in our workspace.",
+    "start": 291.12,
+    "end": 293.76
+  },
+  {
+    "text": "Okay, so the full project is stored in our workspace.",
+    "start": 293.76,
+    "end": 295.92
+  },
+  {
+    "text": "Our full workspace is basically just a folder",
+    "start": 295.92,
+    "end": 297.84
+  },
+  {
+    "text": "that you're making in laptop.",
+    "start": 297.84,
+    "end": 299.12
+  },
+  {
+    "text": "And all the files that the actual agent is using",
+    "start": 299.12,
+    "end": 301.6
+  },
+  {
+    "text": "are all going to be stored there.",
+    "start": 301.6,
+    "end": 303.04
+  },
+  {
+    "text": "So that you end up having different folders",
+    "start": 303.04,
+    "end": 304.64
+  },
+  {
+    "text": "in your sort of desktop,",
+    "start": 304.64,
+    "end": 306.24
+  },
+  {
+    "text": "right, which all represents different projects.",
+    "start": 306.24,
+    "end": 308.4
+  },
+  {
+    "text": "Which again, are files,",
+    "start": 308.4,
+    "end": 309.36
+  },
+  {
+    "text": "and also the code that the AI agent built,",
+    "start": 309.36,
+    "end": 311.76
+  },
+  {
+    "text": "and the files that it uses to make that code.",
+    "start": 311.76,
+    "end": 313.44
+  },
+  {
+    "text": "So now that you understand the basics",
+    "start": 313.6,
+    "end": 314.8
+  },
+  {
+    "text": "of how it all flows together and connected each other,",
+    "start": 314.8,
+    "end": 317.04
+  },
+  {
+    "text": "let's dive into the actual platform",
+    "start": 317.04,
+    "end": 318.56
+  },
+  {
+    "text": "and show you how it works.",
+    "start": 318.56,
+    "end": 319.6
+  },
+  {
+    "text": "All right, so the first thing you want to do",
+    "start": 319.6,
+    "end": 320.88
+  },
+  {
+    "text": "is you want to be able to download",
+    "start": 320.88,
+    "end": 322.8
+  },
+  {
+    "text": "the actual software on your MacBook.",
+    "start": 322.8,
+    "end": 324.56
+  },
+  {
+    "text": "And so you can either download from Mac OS here",
+    "start": 324.56,
+    "end": 326.96
+  },
+  {
+    "text": "or you can press download here,",
+    "start": 326.96,
+    "end": 328.4
+  },
+  {
+    "text": "and it'll take you to a page",
+    "start": 328.4,
+    "end": 329.28
+  },
+  {
+    "text": "where you can download it for Windows, Linux,",
+    "start": 329.28,
+    "end": 331.36
+  },
+  {
+    "text": "and Mac OS as well.",
+    "start": 331.36,
+    "end": 332.48
+  },
+  {
+    "text": "Once you've downloaded the software,",
+    "start": 332.48,
+    "end": 333.84
+  },
+  {
+    "text": "you will get on a page that looks like this.",
+    "start": 333.84,
+    "end": 335.48
+  },
+  {
+    "text": "Now it might seem a bit complex",
+    "start": 335.48,
+    "end": 336.92
+  },
+  {
+    "text": "because it starts showing you folders,",
+    "start": 336.92,
+    "end": 339.04
+  },
+  {
+    "text": "manage, repository.",
+    "start": 339.04,
+    "end": 340.72
+  },
+  {
+    "text": "It looks a bit techy here and there,",
+    "start": 340.72,
+    "end": 342.48
+  },
+  {
+    "text": "but it actually is very easy to understand.",
+    "start": 342.48,
+    "end": 344.36
+  },
+  {
+    "text": "So the three different components to it.",
+    "start": 344.36,
+    "end": 345.76
+  },
+  {
+    "text": "There is one component here at the left hand side.",
+    "start": 345.76,
+    "end": 347.76
+  },
+  {
+    "text": "There is a second, which is the middle,",
+    "start": 347.76,
+    "end": 349.4
+  },
+  {
+    "text": "and then the third one, which is here.",
+    "start": 349.4,
+    "end": 350.76
+  },
+  {
+    "text": "Now this is what we called editor.",
+    "start": 350.76,
+    "end": 353.2
+  },
+  {
+    "text": "So we edit the actual things.",
+    "start": 353.2,
+    "end": 354.52
+  },
+  {
+    "text": "All right, so on the left hand side,",
+    "start": 354.52,
+    "end": 355.64
+  },
+  {
+    "text": "we have the open folder.",
+    "start": 355.64,
+    "end": 357.0
+  },
+  {
+    "text": "So this is where we get to make the folder",
+    "start": 357.0,
+    "end": 358.6
+  },
+  {
+    "text": "which is gonna be on stored in our MacBook or our computer.",
+    "start": 358.6,
+    "end": 361.24
+  },
+  {
+    "text": "Why? It's because all the artifacts,",
+    "start": 361.24,
+    "end": 363.2
+  },
+  {
+    "text": "which is all the files, the whole code,",
+    "start": 363.2,
+    "end": 364.76
+  },
+  {
+    "text": "all the different things that it uses",
+    "start": 364.76,
+    "end": 366.12
+  },
+  {
+    "text": "to make the actual software will be stored in one place,",
+    "start": 366.12,
+    "end": 369.16
+  },
+  {
+    "text": "and that's gonna be that folder, which is the workspace.",
+    "start": 369.16,
+    "end": 372.08
+  },
+  {
+    "text": "And when you open this folder,",
+    "start": 372.08,
+    "end": 373.2
+  },
+  {
+    "text": "so let's say we open it up, we cut in your folder,",
+    "start": 373.2,
+    "end": 375.72
+  },
+  {
+    "text": "and we name it test and intent.",
+    "start": 375.72,
+    "end": 378.4
+  },
+  {
+    "text": "We can create this, and now I can open it,",
+    "start": 378.4,
+    "end": 382.16
+  },
+  {
+    "text": "and then I can put, yes, I trust the authors.",
+    "start": 382.16,
+    "end": 384.72
+  },
+  {
+    "text": "And right here, I can see that we have opened a workspace.",
+    "start": 384.72,
+    "end": 388.92
+  },
+  {
+    "text": "And now I can start adding a files right here",
+    "start": 388.92,
+    "end": 391.16
+  },
+  {
+    "text": "to the workspace that the agent can actually use",
+    "start": 391.16,
+    "end": 393.36
+  },
+  {
+    "text": "when making the software, okay?",
+    "start": 393.36,
+    "end": 394.96
+  },
+  {
+    "text": "Now once we have made this in the middle right here,",
+    "start": 394.96,
+    "end": 397.28
+  },
+  {
+    "text": "I can see the code beam built live.",
+    "start": 397.28,
+    "end": 399.04
+  },
+  {
+    "text": "And on the right hand side,",
+    "start": 399.04,
+    "end": 400.04
+  },
+  {
+    "text": "you can think of this as the chatbot",
+    "start": 400.04,
+    "end": 401.68
+  },
+  {
+    "text": "that you talk to, sort of like the AI that you're actually using,",
+    "start": 401.68,
+    "end": 404.68
+  },
+  {
+    "text": "to make the software.",
+    "start": 404.68,
+    "end": 405.52
+  },
+  {
+    "text": "And so here is where you actually tell it to action on something.",
+    "start": 405.52,
+    "end": 407.76
+  },
+  {
+    "text": "Now right here, you can see that you have the different models.",
+    "start": 407.76,
+    "end": 410.16
+  },
+  {
+    "text": "So this is the brain, Gemini3Pro, low, flash,",
+    "start": 410.16,
+    "end": 413.56
+  },
+  {
+    "text": "sonnet, sonnet here, and GPD as well.",
+    "start": 413.56,
+    "end": 416.16
+  },
+  {
+    "text": "Again, Gemini3Pro is great when you're building web apps,",
+    "start": 416.16,
+    "end": 418.48
+  },
+  {
+    "text": "just because it is very good to make it visually appealing.",
+    "start": 418.48,
+    "end": 421.24
+  },
+  {
+    "text": "What Cloud Opus 4.5 is something that, you know,",
+    "start": 421.24,
+    "end": 423.28
+  },
+  {
+    "text": "you actually use when you're making something",
+    "start": 423.28,
+    "end": 425.0
+  },
+  {
+    "text": "that's a bit more complex when you're making software,",
+    "start": 425.0,
+    "end": 427.12
+  },
+  {
+    "text": "and then finally GPD for, you know, easier tasks as well.",
+    "start": 427.12,
+    "end": 429.76
+  },
+  {
+    "text": "And then on the left hand side, you can see that we have",
+    "start": 429.76,
+    "end": 431.4
+  },
+  {
+    "text": "two different types of conversation modes.",
+    "start": 431.44,
+    "end": 433.28
+  },
+  {
+    "text": "We have planning, we have fast.",
+    "start": 433.28,
+    "end": 434.6
+  },
+  {
+    "text": "And what it is in a very easy way is that when you tell the agent",
+    "start": 434.6,
+    "end": 437.32
+  },
+  {
+    "text": "to do something, so let's say you tell it to make a software.",
+    "start": 437.32,
+    "end": 439.4
+  },
+  {
+    "text": "Do you want the agent to plan before executing the tasks,",
+    "start": 439.4,
+    "end": 442.6
+  },
+  {
+    "text": "which is planning before executing the task?",
+    "start": 442.6,
+    "end": 444.56
+  },
+  {
+    "text": "Well, yes, I do.",
+    "start": 444.56,
+    "end": 445.32
+  },
+  {
+    "text": "I want to see exactly how it plans",
+    "start": 445.32,
+    "end": 446.84
+  },
+  {
+    "text": "throughout the actual way of making a software,",
+    "start": 446.84,
+    "end": 449.2
+  },
+  {
+    "text": "so that if anything goes wrong, I'm there.",
+    "start": 449.2,
+    "end": 451.08
+  },
+  {
+    "text": "Okay? On the other hand, we have fast.",
+    "start": 451.08,
+    "end": 453.64
+  },
+  {
+    "text": "So the agent will execute the task directly.",
+    "start": 453.64,
+    "end": 455.6
+  },
+  {
+    "text": "This is used for simple tasks that can be completely faster.",
+    "start": 455.6,
+    "end": 458.0
+  },
+  {
+    "text": "So if you are making a software,",
+    "start": 458.0,
+    "end": 459.48
+  },
+  {
+    "text": "you typically want to have it on planning mode.",
+    "start": 459.48,
+    "end": 461.76
+  },
+  {
+    "text": "To make sure that you're all good.",
+    "start": 461.76,
+    "end": 462.88
+  },
+  {
+    "text": "Now, one thing that you do want to do is you want to make sure",
+    "start": 462.88,
+    "end": 464.68
+  },
+  {
+    "text": "that the agent, when it's making a software,",
+    "start": 464.68,
+    "end": 466.48
+  },
+  {
+    "text": "it doesn't have to ask you every single time",
+    "start": 466.48,
+    "end": 468.4
+  },
+  {
+    "text": "if this is right or if this is wrong, right?",
+    "start": 468.4,
+    "end": 470.04
+  },
+  {
+    "text": "Because it can be overloading, especially when you're making",
+    "start": 470.04,
+    "end": 471.64
+  },
+  {
+    "text": "something a bit more complex.",
+    "start": 471.64,
+    "end": 472.84
+  },
+  {
+    "text": "You don't want to get questions all the time.",
+    "start": 472.84,
+    "end": 474.48
+  },
+  {
+    "text": "And so the way to change that is you want to go to these",
+    "start": 474.48,
+    "end": 476.52
+  },
+  {
+    "text": "settings on the top, you want to go to open",
+    "start": 476.52,
+    "end": 478.64
+  },
+  {
+    "text": "anti-gravity user settings, and then right here on agent,",
+    "start": 478.64,
+    "end": 482.32
+  },
+  {
+    "text": "you'll be able to see that this will be turned on.",
+    "start": 482.32,
+    "end": 484.56
+  },
+  {
+    "text": "So you want to turn off, and you want to make sure",
+    "start": 484.56,
+    "end": 486.52
+  },
+  {
+    "text": "that the review policy is turned to always proceed,",
+    "start": 486.52,
+    "end": 489.44
+  },
+  {
+    "text": "and terminal command auto execution is turned to always",
+    "start": 489.8,
+    "end": 492.36
+  },
+  {
+    "text": "proceed.",
+    "start": 492.36,
+    "end": 492.96
+  },
+  {
+    "text": "Now, is this the safest thing to do?",
+    "start": 492.96,
+    "end": 494.6
+  },
+  {
+    "text": "No.",
+    "start": 494.6,
+    "end": 495.36
+  },
+  {
+    "text": "But when I am building software, I don't want to be there.",
+    "start": 495.36,
+    "end": 497.6
+  },
+  {
+    "text": "As an I can go get food, I can go get a drink, and so on.",
+    "start": 497.6,
+    "end": 499.88
+  },
+  {
+    "text": "And when I come back, I can make sure that it's done.",
+    "start": 499.88,
+    "end": 501.88
+  },
+  {
+    "text": "Without me having to answer every single question,",
+    "start": 501.88,
+    "end": 504.12
+  },
+  {
+    "text": "and making sure that I'm there for every single step,",
+    "start": 504.12,
+    "end": 505.92
+  },
+  {
+    "text": "which is why I always put proceed.",
+    "start": 505.92,
+    "end": 507.32
+  },
+  {
+    "text": "But if you're doing something a bit more sensitive,",
+    "start": 507.32,
+    "end": 509.16
+  },
+  {
+    "text": "then you might want to have this to request a view,",
+    "start": 509.16,
+    "end": 510.76
+  },
+  {
+    "text": "to make sure that the agent always gets your input",
+    "start": 510.76,
+    "end": 512.52
+  },
+  {
+    "text": "for every single step.",
+    "start": 512.52,
+    "end": 513.36
+  },
+  {
+    "text": "So that right there is the main editor interface.",
+    "start": 513.36,
+    "end": 515.16
+  },
+  {
+    "text": "Now, on the left hand side, you can also see that we have",
+    "start": 515.16,
+    "end": 517.08
+  },
+  {
+    "text": "code search, we have source control, run and debug,",
+    "start": 517.08,
+    "end": 520.2
+  },
+  {
+    "text": "or more explorer and extensions.",
+    "start": 520.2,
+    "end": 522.2
+  },
+  {
+    "text": "Now, code search is when you want to find something",
+    "start": 522.2,
+    "end": 524.12
+  },
+  {
+    "text": "within the code.",
+    "start": 524.12,
+    "end": 525.2
+  },
+  {
+    "text": "I don't typically use this, neither are you, to be honest,",
+    "start": 525.2,
+    "end": 527.44
+  },
+  {
+    "text": "especially when you're not a coder, which is fine.",
+    "start": 527.44,
+    "end": 529.76
+  },
+  {
+    "text": "Then we have source control, we have run and debug,",
+    "start": 529.76,
+    "end": 531.68
+  },
+  {
+    "text": "and we have run more explorer.",
+    "start": 531.68,
+    "end": 532.96
+  },
+  {
+    "text": "Three things that I don't really use,",
+    "start": 532.96,
+    "end": 534.64
+  },
+  {
+    "text": "the main one that you're going to use out of this three",
+    "start": 534.64,
+    "end": 536.84
+  },
+  {
+    "text": "would be run and debug, in case something is wrong",
+    "start": 536.84,
+    "end": 539.72
+  },
+  {
+    "text": "with the code, and you want to debug it.",
+    "start": 539.72,
+    "end": 541.04
+  },
+  {
+    "text": "Debug just means fixing the code.",
+    "start": 541.04,
+    "end": 542.76
+  },
+  {
+    "text": "You can see everything here.",
+    "start": 542.76,
+    "end": 543.64
+  },
+  {
+    "text": "And then finally, we have extensions,",
+    "start": 543.64,
+    "end": 545.0
+  },
+  {
+    "text": "which you can think of the app store for integrity,",
+    "start": 545.0,
+    "end": 548.16
+  },
+  {
+    "text": "which means that you can get these different apps",
+    "start": 548.16,
+    "end": 549.6
+  },
+  {
+    "text": "and connect them to the software to be able to add",
+    "start": 549.6,
+    "end": 552.08
+  },
+  {
+    "text": "functionalities.",
+    "start": 552.08,
+    "end": 552.92
+  },
+  {
+    "text": "Now, something that we're actually going to use",
+    "start": 552.92,
+    "end": 554.44
+  },
+  {
+    "text": "when making the software, but something that you could do",
+    "start": 554.44,
+    "end": 556.04
+  },
+  {
+    "text": "to add more things over time.",
+    "start": 556.04,
+    "end": 557.16
+  },
+  {
+    "text": "And lastly, from the editor settings,",
+    "start": 557.16,
+    "end": 558.6
+  },
+  {
+    "text": "we also have the customization and MPC servers.",
+    "start": 558.6,
+    "end": 561.72
+  },
+  {
+    "text": "I'm not going to dive into this in specific.",
+    "start": 561.72,
+    "end": 563.52
+  },
+  {
+    "text": "I'm going to dive into this later on.",
+    "start": 563.52,
+    "end": 565.2
+  },
+  {
+    "text": "But customization is basically when you want to make",
+    "start": 565.2,
+    "end": 567.12
+  },
+  {
+    "text": "the agent better, you can also add more rules,",
+    "start": 567.12,
+    "end": 569.2
+  },
+  {
+    "text": "and I guess more files, that you can just always reference.",
+    "start": 569.2,
+    "end": 571.28
+  },
+  {
+    "text": "And MPC servers, if you press on here,",
+    "start": 571.28,
+    "end": 573.48
+  },
+  {
+    "text": "you can then look for the MPC server.",
+    "start": 573.48,
+    "end": 575.28
+  },
+  {
+    "text": "Now, MPC stands for model context protocol.",
+    "start": 575.28,
+    "end": 577.92
+  },
+  {
+    "text": "And what it means is that you now basically have the ability",
+    "start": 577.92,
+    "end": 580.36
+  },
+  {
+    "text": "to connect to any software that you want in this list.",
+    "start": 580.36,
+    "end": 584.0
+  },
+  {
+    "text": "But also, if you press manage MPC servers,",
+    "start": 584.0,
+    "end": 587.0
+  },
+  {
+    "text": "you can also press this button right here,",
+    "start": 587.0,
+    "end": 588.4
+  },
+  {
+    "text": "which is view, raw configuration,",
+    "start": 588.4,
+    "end": 590.36
+  },
+  {
+    "text": "and you can add your own API, which you are going to do",
+    "start": 590.36,
+    "end": 592.64
+  },
+  {
+    "text": "when you're connecting any time to integrity.",
+    "start": 592.64,
+    "end": 594.68
+  },
+  {
+    "text": "And now that we're done with this,",
+    "start": 594.68,
+    "end": 595.52
+  },
+  {
+    "text": "we can press open agent manager,",
+    "start": 595.52,
+    "end": 597.24
+  },
+  {
+    "text": "and this will take us to the agent manager right here.",
+    "start": 597.24,
+    "end": 599.36
+  },
+  {
+    "text": "Now, for the sake of this video,",
+    "start": 599.36,
+    "end": 600.32
+  },
+  {
+    "text": "because I want to keep it simple for now,",
+    "start": 600.32,
+    "end": 602.04
+  },
+  {
+    "text": "I'm not going to dive too deep into the actual agents",
+    "start": 602.04,
+    "end": 604.52
+  },
+  {
+    "text": "and how they work and actually test them out.",
+    "start": 604.52,
+    "end": 607.08
+  },
+  {
+    "text": "But if you want to video on this,",
+    "start": 607.08,
+    "end": 607.96
+  },
+  {
+    "text": "you can let me know in the comments down below.",
+    "start": 607.96,
+    "end": 609.52
+  },
+  {
+    "text": "I'm happy to do it.",
+    "start": 609.52,
+    "end": 610.36
+  },
+  {
+    "text": "But all it is is for every project,",
+    "start": 610.36,
+    "end": 612.12
+  },
+  {
+    "text": "every workspace that you have,",
+    "start": 612.12,
+    "end": 613.52
+  },
+  {
+    "text": "there's going to be at least one agent working on something.",
+    "start": 613.52,
+    "end": 616.32
+  },
+  {
+    "text": "So at least one agent may be working on a software app,",
+    "start": 616.32,
+    "end": 618.76
+  },
+  {
+    "text": "or maybe working on the interface",
+    "start": 618.76,
+    "end": 620.4
+  },
+  {
+    "text": "of the software that you're building.",
+    "start": 620.4,
+    "end": 622.04
+  },
+  {
+    "text": "But then you can also run a different agent in parallel,",
+    "start": 622.04,
+    "end": 625.24
+  },
+  {
+    "text": "so simultaneously at the same time,",
+    "start": 625.24,
+    "end": 626.76
+  },
+  {
+    "text": "to be able to have different agents",
+    "start": 626.76,
+    "end": 628.72
+  },
+  {
+    "text": "doing different things at the same time",
+    "start": 628.72,
+    "end": 630.6
+  },
+  {
+    "text": "when you are making the software.",
+    "start": 630.6,
+    "end": 631.68
+  },
+  {
+    "text": "And you do this by starting the conversation,",
+    "start": 631.68,
+    "end": 633.76
+  },
+  {
+    "text": "but you can't hear, again,",
+    "start": 633.76,
+    "end": 634.84
+  },
+  {
+    "text": "it looks pretty similar to the one we had before,",
+    "start": 634.84,
+    "end": 636.68
+  },
+  {
+    "text": "but you're all going to be under the same workspace,",
+    "start": 636.68,
+    "end": 638.92
+  },
+  {
+    "text": "and you can add more and more agents here.",
+    "start": 638.92,
+    "end": 640.52
+  },
+  {
+    "text": "So you can say hello, let me just put it here.",
+    "start": 640.52,
+    "end": 642.76
+  },
+  {
+    "text": "You'll see the agent here,",
+    "start": 642.76,
+    "end": 644.12
+  },
+  {
+    "text": "and you can add another one here.",
+    "start": 644.12,
+    "end": 646.16
+  },
+  {
+    "text": "Hey, and you start adding more and more agents,",
+    "start": 646.16,
+    "end": 649.48
+  },
+  {
+    "text": "which will work simultaneously",
+    "start": 649.48,
+    "end": 651.36
+  },
+  {
+    "text": "under the same project and workspace.",
+    "start": 651.36,
+    "end": 653.68
+  },
+  {
+    "text": "Okay, I'm just going to delete the conversation",
+    "start": 653.68,
+    "end": 656.44
+  },
+  {
+    "text": "right here, and delete this here as well.",
+    "start": 656.44,
+    "end": 659.04
+  },
+  {
+    "text": "And this is great because if one agent is doing something,",
+    "start": 659.04,
+    "end": 661.4
+  },
+  {
+    "text": "and it takes a bit longer,",
+    "start": 661.44,
+    "end": 662.48
+  },
+  {
+    "text": "you can start working on the next task at the same time.",
+    "start": 662.48,
+    "end": 665.36
+  },
+  {
+    "text": "Now talking about running different agents altogether,",
+    "start": 665.36,
+    "end": 667.64
+  },
+  {
+    "text": "there's a concept of pricing and context window length.",
+    "start": 667.64,
+    "end": 670.76
+  },
+  {
+    "text": "What that means is that yes,",
+    "start": 670.76,
+    "end": 671.72
+  },
+  {
+    "text": "antiquity is free, but at the same time,",
+    "start": 671.72,
+    "end": 673.76
+  },
+  {
+    "text": "there are limits to how much power,",
+    "start": 673.76,
+    "end": 675.64
+  },
+  {
+    "text": "how much context you're giving the agent,",
+    "start": 675.64,
+    "end": 677.68
+  },
+  {
+    "text": "and how many agents you can run altogether,",
+    "start": 677.68,
+    "end": 679.44
+  },
+  {
+    "text": "because you can run into rate limits,",
+    "start": 679.44,
+    "end": 681.2
+  },
+  {
+    "text": "which means that it's telling you,",
+    "start": 681.2,
+    "end": 681.96
+  },
+  {
+    "text": "hey, you're using different things too much,",
+    "start": 681.96,
+    "end": 684.12
+  },
+  {
+    "text": "you're basically, you're running",
+    "start": 684.12,
+    "end": 685.32
+  },
+  {
+    "text": "to putting too much information to the system,",
+    "start": 685.32,
+    "end": 687.4
+  },
+  {
+    "text": "and you're giving too many tasks to do at the same time,",
+    "start": 687.4,
+    "end": 690.12
+  },
+  {
+    "text": "you have to slow down.",
+    "start": 690.12,
+    "end": 690.96
+  },
+  {
+    "text": "And in that case, you would have to upgrade,",
+    "start": 690.96,
+    "end": 692.68
+  },
+  {
+    "text": "or you have to wait five days.",
+    "start": 692.68,
+    "end": 694.16
+  },
+  {
+    "text": "Okay, bear that in mind when you are building this.",
+    "start": 694.16,
+    "end": 696.24
+  },
+  {
+    "text": "Maybe it wasn't a thing two weeks ago, but it is now.",
+    "start": 696.24,
+    "end": 698.44
+  },
+  {
+    "text": "All right, so now onto the font part,",
+    "start": 698.44,
+    "end": 699.68
+  },
+  {
+    "text": "which is actually building the vibe coded app step by step.",
+    "start": 699.68,
+    "end": 702.2
+  },
+  {
+    "text": "The first thing you want to do is you want to open folder,",
+    "start": 702.2,
+    "end": 704.08
+  },
+  {
+    "text": "and you want to name a folder in your computer.",
+    "start": 704.08,
+    "end": 706.08
+  },
+  {
+    "text": "You can name this, finance dashboard, dashboard right here.",
+    "start": 706.08,
+    "end": 711.08
+  },
+  {
+    "text": "Create, and you want to press open.",
+    "start": 711.36,
+    "end": 713.76
+  },
+  {
+    "text": "So this is where we'll be adding all the files that we need.",
+    "start": 713.76,
+    "end": 715.68
+  },
+  {
+    "text": "Now, for every vibe coded app,",
+    "start": 715.68,
+    "end": 717.28
+  },
+  {
+    "text": "you can think of it as a GPT,",
+    "start": 717.28,
+    "end": 719.16
+  },
+  {
+    "text": "where a GPT maybe does a specific function.",
+    "start": 719.16,
+    "end": 721.12
+  },
+  {
+    "text": "In this case, the GPT builds you an app.",
+    "start": 721.12,
+    "end": 723.36
+  },
+  {
+    "text": "For every GPT, you need a prompt, you need instructions.",
+    "start": 723.36,
+    "end": 726.2
+  },
+  {
+    "text": "And so when I build a vibe coded app,",
+    "start": 726.2,
+    "end": 728.32
+  },
+  {
+    "text": "when I build an app, which in this case,",
+    "start": 728.32,
+    "end": 729.68
+  },
+  {
+    "text": "let's build a finance dashboard,",
+    "start": 729.68,
+    "end": 731.04
+  },
+  {
+    "text": "I want to give the GPT, which in this case is the agent,",
+    "start": 731.04,
+    "end": 734.52
+  },
+  {
+    "text": "instructions that it needs to follow when making the app.",
+    "start": 734.52,
+    "end": 737.2
+  },
+  {
+    "text": "But I also want to give it the brand guidelines",
+    "start": 737.2,
+    "end": 739.36
+  },
+  {
+    "text": "of my company to that with this two together,",
+    "start": 739.36,
+    "end": 742.16
+  },
+  {
+    "text": "it then gives us a much better output",
+    "start": 742.16,
+    "end": 743.76
+  },
+  {
+    "text": "compared to what I actually want",
+    "start": 743.76,
+    "end": 745.12
+  },
+  {
+    "text": "than what I'm envisioning, compared to if I don't do that.",
+    "start": 745.12,
+    "end": 748.12
+  },
+  {
+    "text": "Okay, so the first thing we want to do",
+    "start": 748.12,
+    "end": 749.24
+  },
+  {
+    "text": "is I want to go here and I can press new file.",
+    "start": 749.24,
+    "end": 751.68
+  },
+  {
+    "text": "So again, these are the files that the agent",
+    "start": 751.68,
+    "end": 753.28
+  },
+  {
+    "text": "is going to be using when making the app.",
+    "start": 753.28,
+    "end": 755.32
+  },
+  {
+    "text": "So you want to give it context as to what you want it to do.",
+    "start": 755.32,
+    "end": 758.24
+  },
+  {
+    "text": "And the file, we name it as Gemini.md.",
+    "start": 758.24,
+    "end": 761.72
+  },
+  {
+    "text": "Now, md stands for markdown,",
+    "start": 761.72,
+    "end": 763.12
+  },
+  {
+    "text": "which is a type of way that you write things",
+    "start": 763.12,
+    "end": 765.04
+  },
+  {
+    "text": "so computer can, you know, they can look",
+    "start": 765.04,
+    "end": 767.04
+  },
+  {
+    "text": "at the hierarchy of text.",
+    "start": 767.04,
+    "end": 768.28
+  },
+  {
+    "text": "Anyone would be hashtag,",
+    "start": 768.28,
+    "end": 769.44
+  },
+  {
+    "text": "heading tool be two hashtags and so on, right?",
+    "start": 769.44,
+    "end": 772.28
+  },
+  {
+    "text": "That way then understands the hierarchy of text.",
+    "start": 772.28,
+    "end": 774.32
+  },
+  {
+    "text": "So that's going to be for this system instructions.",
+    "start": 774.32,
+    "end": 776.16
+  },
+  {
+    "text": "And then we want to create a new file,",
+    "start": 776.16,
+    "end": 777.64
+  },
+  {
+    "text": "which is going to be called brand guidelines.md.",
+    "start": 777.64,
+    "end": 782.52
+  },
+  {
+    "text": "And this is going to be the file",
+    "start": 782.52,
+    "end": 783.44
+  },
+  {
+    "text": "where we add the brand guidelines for our brand",
+    "start": 783.44,
+    "end": 785.72
+  },
+  {
+    "text": "so that it uses that one making the app.",
+    "start": 785.72,
+    "end": 787.28
+  },
+  {
+    "text": "First thing we want to do here is go to the notion document",
+    "start": 787.28,
+    "end": 789.32
+  },
+  {
+    "text": "which has both the system instructions prompt",
+    "start": 789.32,
+    "end": 791.32
+  },
+  {
+    "text": "and the brand guidelines.",
+    "start": 791.32,
+    "end": 792.52
+  },
+  {
+    "text": "If you want access to this document,",
+    "start": 792.52,
+    "end": 793.68
+  },
+  {
+    "text": "you can check it out in the second link down below",
+    "start": 793.68,
+    "end": 795.16
+  },
+  {
+    "text": "in my free school community.",
+    "start": 795.16,
+    "end": 796.56
+  },
+  {
+    "text": "And once you get on this document,",
+    "start": 796.56,
+    "end": 797.84
+  },
+  {
+    "text": "you can simply just copy the system instructions",
+    "start": 797.84,
+    "end": 800.2
+  },
+  {
+    "text": "and bring it here and paste it",
+    "start": 800.2,
+    "end": 802.04
+  },
+  {
+    "text": "and make sure that you press command S,",
+    "start": 802.04,
+    "end": 804.24
+  },
+  {
+    "text": "so you save the file.",
+    "start": 804.24,
+    "end": 806.04
+  },
+  {
+    "text": "And the same thing with brand guidelines.",
+    "start": 806.04,
+    "end": 807.64
+  },
+  {
+    "text": "Go back here and you copy and then you paste here.",
+    "start": 807.64,
+    "end": 811.0
+  },
+  {
+    "text": "Command S.",
+    "start": 811.96,
+    "end": 812.88
+  },
+  {
+    "text": "So first thing is the instructions.",
+    "start": 812.88,
+    "end": 814.52
+  },
+  {
+    "text": "So we say build a personal finance dashboard.",
+    "start": 814.52,
+    "end": 816.6
+  },
+  {
+    "text": "And by the way, these asterisk here",
+    "start": 816.6,
+    "end": 818.0
+  },
+  {
+    "text": "are just bolding the text, right?",
+    "start": 818.0,
+    "end": 819.96
+  },
+  {
+    "text": "So it recognizes that that's one",
+    "start": 819.96,
+    "end": 821.52
+  },
+  {
+    "text": "of the most important parts of that sentence.",
+    "start": 821.52,
+    "end": 823.68
+  },
+  {
+    "text": "For tracking income expenses, savings and budget,",
+    "start": 823.68,
+    "end": 825.88
+  },
+  {
+    "text": "this app allows users to monitor their financial health,",
+    "start": 825.88,
+    "end": 828.24
+  },
+  {
+    "text": "view transaction history, manage cards",
+    "start": 828.24,
+    "end": 830.12
+  },
+  {
+    "text": "and track spending against budget limits.",
+    "start": 830.12,
+    "end": 832.28
+  },
+  {
+    "text": "Navigation structures, we have the top navigation tabs,",
+    "start": 832.28,
+    "end": 834.92
+  },
+  {
+    "text": "the header elements, the dashboard page,",
+    "start": 834.92,
+    "end": 837.12
+  },
+  {
+    "text": "we have card one, card two, income expense,",
+    "start": 837.12,
+    "end": 839.44
+  },
+  {
+    "text": "so those savings.",
+    "start": 839.44,
+    "end": 840.28
+  },
+  {
+    "text": "So very detailed prompt,",
+    "start": 840.28,
+    "end": 841.64
+  },
+  {
+    "text": "expanding exactly what I want inside the software.",
+    "start": 841.64,
+    "end": 844.48
+  },
+  {
+    "text": "Okay, the more explicit you are with the instructions,",
+    "start": 844.48,
+    "end": 846.88
+  },
+  {
+    "text": "the better it is.",
+    "start": 846.88,
+    "end": 847.88
+  },
+  {
+    "text": "Because yes, these software are amazing",
+    "start": 847.88,
+    "end": 850.4
+  },
+  {
+    "text": "and building software,",
+    "start": 850.4,
+    "end": 851.56
+  },
+  {
+    "text": "but they're only as good as the instructions",
+    "start": 851.56,
+    "end": 853.48
+  },
+  {
+    "text": "that you tell them to.",
+    "start": 853.48,
+    "end": 854.32
+  },
+  {
+    "text": "Because that's say you had a user in both, really fast guy,",
+    "start": 854.32,
+    "end": 856.96
+  },
+  {
+    "text": "right?",
+    "start": 856.96,
+    "end": 857.8
+  },
+  {
+    "text": "But if you put him in a race,",
+    "start": 857.8,
+    "end": 858.8
+  },
+  {
+    "text": "you need to run left,",
+    "start": 858.8,
+    "end": 859.48
+  },
+  {
+    "text": "hit one on left and you lose it.",
+    "start": 859.48,
+    "end": 861.12
+  },
+  {
+    "text": "Why?",
+    "start": 861.12,
+    "end": 861.96
+  },
+  {
+    "text": "Because of the instructions.",
+    "start": 861.96,
+    "end": 862.96
+  },
+  {
+    "text": "Okay, so it's not about the powerful",
+    "start": 862.96,
+    "end": 864.12
+  },
+  {
+    "text": "and so you want to make sure that your instructions are",
+    "start": 864.16,
+    "end": 865.44
+  },
+  {
+    "text": "dulled in, which is why this prompt is very, very detailed.",
+    "start": 865.44,
+    "end": 867.52
+  },
+  {
+    "text": "And that's going to be for the system instructions.",
+    "start": 867.52,
+    "end": 868.92
+  },
+  {
+    "text": "And then we have brand guidelines.",
+    "start": 868.92,
+    "end": 870.52
+  },
+  {
+    "text": "So here I put brand name, jam solutions,",
+    "start": 870.52,
+    "end": 872.68
+  },
+  {
+    "text": "and then we have the logo usage, the logo don'ts,",
+    "start": 872.68,
+    "end": 875.12
+  },
+  {
+    "text": "then we have primary colors, dark blue,",
+    "start": 875.12,
+    "end": 877.52
+  },
+  {
+    "text": "what kind of actual color to be one inside,",
+    "start": 877.52,
+    "end": 879.76
+  },
+  {
+    "text": "second colors, neutral colors, typography,",
+    "start": 879.76,
+    "end": 881.92
+  },
+  {
+    "text": "UI elements, so a bunch of things that I want",
+    "start": 881.92,
+    "end": 884.0
+  },
+  {
+    "text": "according to my brand and my agency.",
+    "start": 884.0,
+    "end": 885.64
+  },
+  {
+    "text": "Then we also have tone of voice and contact as well.",
+    "start": 885.64,
+    "end": 889.2
+  },
+  {
+    "text": "Okay, so these are two different things",
+    "start": 889.2,
+    "end": 891.4
+  },
+  {
+    "text": "that again, it's going to use this context.",
+    "start": 891.4,
+    "end": 892.76
+  },
+  {
+    "text": "And I want to go here.",
+    "start": 892.76,
+    "end": 893.6
+  },
+  {
+    "text": "I want to make sure that this is planning.",
+    "start": 893.6,
+    "end": 894.72
+  },
+  {
+    "text": "I want to make sure that this is Gemini 3 Pro",
+    "start": 894.72,
+    "end": 896.52
+  },
+  {
+    "text": "because I care about the looks.",
+    "start": 896.52,
+    "end": 897.52
+  },
+  {
+    "text": "And right here, I can say, I want you to go to the Gemini.md file",
+    "start": 897.52,
+    "end": 901.08
+  },
+  {
+    "text": "that's in the project.",
+    "start": 901.08,
+    "end": 902.68
+  },
+  {
+    "text": "And I want you to follow, like,",
+    "start": 902.68,
+    "end": 903.8
+  },
+  {
+    "text": "actually read the prompt thoroughly",
+    "start": 903.8,
+    "end": 905.12
+  },
+  {
+    "text": "and make sure you follow the prompt step by step",
+    "start": 905.12,
+    "end": 907.44
+  },
+  {
+    "text": "and build out the software that I want you to build.",
+    "start": 907.44,
+    "end": 909.28
+  },
+  {
+    "text": "And also, when you do build a software,",
+    "start": 909.28,
+    "end": 910.92
+  },
+  {
+    "text": "I also want you to look at the brand guidelines.md file",
+    "start": 910.92,
+    "end": 914.16
+  },
+  {
+    "text": "that's also in the project to make sure",
+    "start": 914.16,
+    "end": 916.12
+  },
+  {
+    "text": "that you get the brand guidelines right",
+    "start": 916.12,
+    "end": 917.6
+  },
+  {
+    "text": "for the software that you're building.",
+    "start": 917.6,
+    "end": 918.88
+  },
+  {
+    "text": "Okay, in case you're wondering how I just spoken",
+    "start": 918.88,
+    "end": 920.84
+  },
+  {
+    "text": "in about this, I'm using whisper flow,",
+    "start": 920.84,
+    "end": 922.36
+  },
+  {
+    "text": "which is a very good software that I use every single day",
+    "start": 922.36,
+    "end": 924.84
+  },
+  {
+    "text": "until my credits run out.",
+    "start": 924.84,
+    "end": 926.84
+  },
+  {
+    "text": "So that's it.",
+    "start": 926.84,
+    "end": 928.0
+  },
+  {
+    "text": "I'm going to press run.",
+    "start": 928.0,
+    "end": 929.28
+  },
+  {
+    "text": "And now we get to see the agent live.",
+    "start": 929.28,
+    "end": 931.76
+  },
+  {
+    "text": "So you can see here, it says we analyzegemoni.md",
+    "start": 931.76,
+    "end": 934.56
+  },
+  {
+    "text": "and analyze brand guidelines,",
+    "start": 934.56,
+    "end": 935.8
+  },
+  {
+    "text": "which is exactly what we wanted to do, right, as context.",
+    "start": 935.8,
+    "end": 938.56
+  },
+  {
+    "text": "And so usually I make sure that I have all these things",
+    "start": 938.56,
+    "end": 941.4
+  },
+  {
+    "text": "kind of lined out before we make the actual software.",
+    "start": 941.4,
+    "end": 944.12
+  },
+  {
+    "text": "All right, so right here on the left,",
+    "start": 944.12,
+    "end": 945.08
+  },
+  {
+    "text": "you can see that now it's making the task.",
+    "start": 945.08,
+    "end": 947.12
+  },
+  {
+    "text": "So a task is basically a list of steps",
+    "start": 947.12,
+    "end": 949.36
+  },
+  {
+    "text": "that it knows, that it just plans,",
+    "start": 949.36,
+    "end": 950.76
+  },
+  {
+    "text": "that it needs to do, to be able to get to the outcome,",
+    "start": 950.76,
+    "end": 953.56
+  },
+  {
+    "text": "which is a full tested app, right, that works,",
+    "start": 953.56,
+    "end": 956.84
+  },
+  {
+    "text": "which is exactly what we wanted to do.",
+    "start": 956.84,
+    "end": 958.32
+  },
+  {
+    "text": "And so now we'll go through step one,",
+    "start": 958.32,
+    "end": 959.6
+  },
+  {
+    "text": "step two, step three, step four, and step five.",
+    "start": 959.6,
+    "end": 961.96
+  },
+  {
+    "text": "It's basically like a software engineer",
+    "start": 961.96,
+    "end": 963.52
+  },
+  {
+    "text": "when they have to make some sort of software,",
+    "start": 963.52,
+    "end": 964.92
+  },
+  {
+    "text": "they will set up a plan that they have to follow,",
+    "start": 964.92,
+    "end": 966.64
+  },
+  {
+    "text": "and this will be the task that it needs to do.",
+    "start": 966.64,
+    "end": 968.52
+  },
+  {
+    "text": "Now in terms of the plan to be able to build this,",
+    "start": 968.52,
+    "end": 971.2
+  },
+  {
+    "text": "we have the implementation plan, which is just made as well.",
+    "start": 971.2,
+    "end": 973.6
+  },
+  {
+    "text": "And the implementation plan will be some sort of plan,",
+    "start": 973.6,
+    "end": 977.24
+  },
+  {
+    "text": "here is some sort of document,",
+    "start": 977.24,
+    "end": 978.68
+  },
+  {
+    "text": "that outlines the different things",
+    "start": 978.76,
+    "end": 981.2
+  },
+  {
+    "text": "that are gonna be within the software,",
+    "start": 981.2,
+    "end": 982.28
+  },
+  {
+    "text": "and the plan of action that it needs to use",
+    "start": 982.28,
+    "end": 984.36
+  },
+  {
+    "text": "when making the software.",
+    "start": 984.36,
+    "end": 986.08
+  },
+  {
+    "text": "Now one feature that I think is really interesting",
+    "start": 986.08,
+    "end": 988.2
+  },
+  {
+    "text": "that they actually added,",
+    "start": 988.2,
+    "end": 989.04
+  },
+  {
+    "text": "is the ability for you to comment on the plan,",
+    "start": 989.04,
+    "end": 991.56
+  },
+  {
+    "text": "and it will use that comment",
+    "start": 991.56,
+    "end": 992.48
+  },
+  {
+    "text": "when actually making the software.",
+    "start": 992.48,
+    "end": 993.92
+  },
+  {
+    "text": "If I go here to, let's say,",
+    "start": 993.92,
+    "end": 994.96
+  },
+  {
+    "text": "apply global styles for base background,",
+    "start": 994.96,
+    "end": 996.92
+  },
+  {
+    "text": "I can then comment, and I can say,",
+    "start": 996.92,
+    "end": 999.2
+  },
+  {
+    "text": "make sure that the background is clean,",
+    "start": 999.2,
+    "end": 1001.64
+  },
+  {
+    "text": "and it's very neutral, and it's nothing crazy.",
+    "start": 1001.64,
+    "end": 1004.36
+  },
+  {
+    "text": "I can press add a comment, and now,",
+    "start": 1004.36,
+    "end": 1007.16
+  },
+  {
+    "text": "I press review, and now it will be using that exact comment",
+    "start": 1007.16,
+    "end": 1010.96
+  },
+  {
+    "text": "when it's making the actual software.",
+    "start": 1010.96,
+    "end": 1013.36
+  },
+  {
+    "text": "Press your view, I can press submit,",
+    "start": 1013.36,
+    "end": 1014.64
+  },
+  {
+    "text": "so if I move myself on the left hand side,",
+    "start": 1014.64,
+    "end": 1016.92
+  },
+  {
+    "text": "you can see here that it said pending comment here,",
+    "start": 1016.92,
+    "end": 1019.0
+  },
+  {
+    "text": "comment it on the implementation plan,",
+    "start": 1019.0,
+    "end": 1020.48
+  },
+  {
+    "text": "and so now it knows that we commented,",
+    "start": 1020.48,
+    "end": 1021.96
+  },
+  {
+    "text": "and it will start maybe iterating that feedback,",
+    "start": 1021.96,
+    "end": 1025.32
+  },
+  {
+    "text": "that we give it, when making the actual interface.",
+    "start": 1025.32,
+    "end": 1028.04
+  },
+  {
+    "text": "As you can see here as well, while I was talking,",
+    "start": 1028.04,
+    "end": 1029.8
+  },
+  {
+    "text": "it made different files.",
+    "start": 1029.8,
+    "end": 1031.68
+  },
+  {
+    "text": "So these are all part of the same sort of software.",
+    "start": 1031.68,
+    "end": 1035.2
+  },
+  {
+    "text": "And while I was talking,",
+    "start": 1035.2,
+    "end": 1036.12
+  },
+  {
+    "text": "it actually started making the different files here.",
+    "start": 1036.12,
+    "end": 1038.4
+  },
+  {
+    "text": "So these are the artifacts that I'm talking about.",
+    "start": 1038.4,
+    "end": 1040.32
+  },
+  {
+    "text": "This is all code, that we're not gonna understand,",
+    "start": 1040.32,
+    "end": 1043.48
+  },
+  {
+    "text": "but it's all gonna be stored under the same project,",
+    "start": 1043.48,
+    "end": 1045.48
+  },
+  {
+    "text": "and we still have brand guidelines,",
+    "start": 1045.48,
+    "end": 1046.92
+  },
+  {
+    "text": "and we still have jemeni.md.",
+    "start": 1046.92,
+    "end": 1048.76
+  },
+  {
+    "text": "And so all of these are gonna be stored",
+    "start": 1048.76,
+    "end": 1050.2
+  },
+  {
+    "text": "in that specific folder project that we mentioned that we made.",
+    "start": 1050.2,
+    "end": 1053.2
+  },
+  {
+    "text": "And if I go back to task, I can see that now,",
+    "start": 1053.2,
+    "end": 1055.56
+  },
+  {
+    "text": "it finished phase one, it finished phase two,",
+    "start": 1055.56,
+    "end": 1057.44
+  },
+  {
+    "text": "it finished phase three, and it's going through one step by step.",
+    "start": 1057.44,
+    "end": 1060.92
+  },
+  {
+    "text": "It's great because I got to see exactly",
+    "start": 1060.92,
+    "end": 1062.76
+  },
+  {
+    "text": "the whole thing behind what it's doing and why it's doing it.",
+    "start": 1062.76,
+    "end": 1065.12
+  },
+  {
+    "text": "It just finished phase three.",
+    "start": 1065.12,
+    "end": 1066.8
+  },
+  {
+    "text": "It's then going to phase four, feature implementation,",
+    "start": 1066.8,
+    "end": 1069.4
+  },
+  {
+    "text": "and it's walking you through exactly step by step",
+    "start": 1069.4,
+    "end": 1071.48
+  },
+  {
+    "text": "what it's doing.",
+    "start": 1071.48,
+    "end": 1072.32
+  },
+  {
+    "text": "And as you can see, I can see you just go off,",
+    "start": 1072.32,
+    "end": 1074.08
+  },
+  {
+    "text": "have dinner, or have a drink, and when I come back,",
+    "start": 1074.08,
+    "end": 1076.48
+  },
+  {
+    "text": "and maybe in five to 10 minutes, it will all be done.",
+    "start": 1076.48,
+    "end": 1079.2
+  },
+  {
+    "text": "But of course, there are times where it starts",
+    "start": 1079.2,
+    "end": 1080.72
+  },
+  {
+    "text": "asking you questions as to whether this is right,",
+    "start": 1080.72,
+    "end": 1082.8
+  },
+  {
+    "text": "whether this is wrong, and you have to be there",
+    "start": 1082.8,
+    "end": 1084.72
+  },
+  {
+    "text": "to give some input.",
+    "start": 1084.72,
+    "end": 1085.56
+  },
+  {
+    "text": "Right, so you just finished the phase four,",
+    "start": 1085.56,
+    "end": 1087.08
+  },
+  {
+    "text": "feature implementation, and I'm having fun",
+    "start": 1087.08,
+    "end": 1089.72
+  },
+  {
+    "text": "actually looking at what it's doing, and so on.",
+    "start": 1089.72,
+    "end": 1091.96
+  },
+  {
+    "text": "Not that I understand most of it, but you know,",
+    "start": 1091.96,
+    "end": 1093.8
+  },
+  {
+    "text": "still nice to look at.",
+    "start": 1093.8,
+    "end": 1094.76
+  },
+  {
+    "text": "So now it's said that it finished phase five as well.",
+    "start": 1094.76,
+    "end": 1096.8
+  },
+  {
+    "text": "So we had phase one until phase five.",
+    "start": 1096.8,
+    "end": 1099.16
+  },
+  {
+    "text": "And there's only two things that I want to show you.",
+    "start": 1099.16,
+    "end": 1100.8
+  },
+  {
+    "text": "The first thing is me telling it,",
+    "start": 1100.8,
+    "end": 1102.64
+  },
+  {
+    "text": "hey, can you actually test it on the browser",
+    "start": 1102.64,
+    "end": 1104.56
+  },
+  {
+    "text": "and make sure everything is working right?",
+    "start": 1104.56,
+    "end": 1106.6
+  },
+  {
+    "text": "Yeah, just test it and let me know if everything's all right.",
+    "start": 1106.6,
+    "end": 1109.36
+  },
+  {
+    "text": "I can press go.",
+    "start": 1109.36,
+    "end": 1110.28
+  },
+  {
+    "text": "And now what it's doing is it's going",
+    "start": 1110.28,
+    "end": 1111.8
+  },
+  {
+    "text": "into the actual local host, right, launch in browser,",
+    "start": 1111.8,
+    "end": 1113.92
+  },
+  {
+    "text": "which will be right here.",
+    "start": 1113.92,
+    "end": 1115.04
+  },
+  {
+    "text": "And now it's trying to launch the application",
+    "start": 1115.04,
+    "end": 1117.08
+  },
+  {
+    "text": "onto our browser to make sure that it test",
+    "start": 1117.08,
+    "end": 1119.76
+  },
+  {
+    "text": "and make sure that everything's good.",
+    "start": 1119.76,
+    "end": 1121.08
+  },
+  {
+    "text": "You can see the blue borders on the left.",
+    "start": 1121.08,
+    "end": 1122.32
+  },
+  {
+    "text": "You can see that it's saying getting D1.",
+    "start": 1122.32,
+    "end": 1124.84
+  },
+  {
+    "text": "So it's just testing things.",
+    "start": 1124.84,
+    "end": 1126.08
+  },
+  {
+    "text": "And now it's going to test the different functionalities",
+    "start": 1126.08,
+    "end": 1128.2
+  },
+  {
+    "text": "of the whole dashboard to make sure that it all flows",
+    "start": 1128.2,
+    "end": 1130.52
+  },
+  {
+    "text": "together and it does everything.",
+    "start": 1130.52,
+    "end": 1132.32
+  },
+  {
+    "text": "Now this basically replaces the job of someone",
+    "start": 1132.32,
+    "end": 1135.12
+  },
+  {
+    "text": "having to build a software and testing it out",
+    "start": 1135.12,
+    "end": 1136.96
+  },
+  {
+    "text": "and see if it works and debug it and so on.",
+    "start": 1136.96,
+    "end": 1138.92
+  },
+  {
+    "text": "Now is it to a place where it can replace",
+    "start": 1138.92,
+    "end": 1140.52
+  },
+  {
+    "text": "a full software engineers role?",
+    "start": 1140.52,
+    "end": 1142.6
+  },
+  {
+    "text": "Probably not now yet, but it will be in a place",
+    "start": 1142.6,
+    "end": 1145.8
+  },
+  {
+    "text": "where it would just because it will pretty much",
+    "start": 1145.8,
+    "end": 1147.72
+  },
+  {
+    "text": "do the whole process from the ideation",
+    "start": 1147.72,
+    "end": 1149.8
+  },
+  {
+    "text": "to the implementation to the planning,",
+    "start": 1149.8,
+    "end": 1151.36
+  },
+  {
+    "text": "to the debugging, to the testing,",
+    "start": 1151.36,
+    "end": 1152.84
+  },
+  {
+    "text": "it will do everything on its own.",
+    "start": 1152.84,
+    "end": 1154.16
+  },
+  {
+    "text": "Now it's that CID that I've tested the application",
+    "start": 1154.16,
+    "end": 1155.8
+  },
+  {
+    "text": "in the browser and everything is working correctly.",
+    "start": 1155.8,
+    "end": 1157.96
+  },
+  {
+    "text": "I've included a recording of the verification session",
+    "start": 1157.96,
+    "end": 1160.24
+  },
+  {
+    "text": "in the walkthrough, which I can open.",
+    "start": 1160.24,
+    "end": 1162.08
+  },
+  {
+    "text": "If I go down here, I can see that in the walkthrough",
+    "start": 1162.08,
+    "end": 1164.0
+  },
+  {
+    "text": "which is one file in the artifacts,",
+    "start": 1164.0,
+    "end": 1166.44
+  },
+  {
+    "text": "it gives us the video of it testing.",
+    "start": 1166.44,
+    "end": 1169.84
+  },
+  {
+    "text": "But so you have everything here all at the same time,",
+    "start": 1169.84,
+    "end": 1172.88
+  },
+  {
+    "text": "which is pretty nuts to see if you can be honest.",
+    "start": 1172.88,
+    "end": 1174.76
+  },
+  {
+    "text": "So you get to see the whole testing process",
+    "start": 1174.76,
+    "end": 1176.84
+  },
+  {
+    "text": "that it went through onto X pretty much.",
+    "start": 1176.84,
+    "end": 1178.88
+  },
+  {
+    "text": "And the last step is actually testing it on our browser",
+    "start": 1178.88,
+    "end": 1180.88
+  },
+  {
+    "text": "to make sure that it does work.",
+    "start": 1180.92,
+    "end": 1182.4
+  },
+  {
+    "text": "Like I can say, can you give me the link",
+    "start": 1182.4,
+    "end": 1184.2
+  },
+  {
+    "text": "and actually host it locally?",
+    "start": 1184.2,
+    "end": 1185.96
+  },
+  {
+    "text": "So I can press the link and it takes me",
+    "start": 1185.96,
+    "end": 1187.48
+  },
+  {
+    "text": "to my browser directly and press go.",
+    "start": 1187.48,
+    "end": 1190.12
+  },
+  {
+    "text": "And here we get the link to your local hosted application.",
+    "start": 1190.12,
+    "end": 1192.96
+  },
+  {
+    "text": "I can press the link, which will take me here.",
+    "start": 1192.96,
+    "end": 1195.68
+  },
+  {
+    "text": "And this will be the full vibe coded app that we just built.",
+    "start": 1195.68,
+    "end": 1199.08
+  },
+  {
+    "text": "We have the dashboard, we have transactions,",
+    "start": 1199.08,
+    "end": 1200.8
+  },
+  {
+    "text": "we have wallet and we have goals.",
+    "start": 1200.8,
+    "end": 1202.72
+  },
+  {
+    "text": "So dashboard will have to the balance,",
+    "start": 1202.72,
+    "end": 1204.04
+  },
+  {
+    "text": "the little income, expenses, savings.",
+    "start": 1204.04,
+    "end": 1205.88
+  },
+  {
+    "text": "We can have my cards, total income,",
+    "start": 1205.88,
+    "end": 1207.76
+  },
+  {
+    "text": "so all the dashboards, the budget,",
+    "start": 1207.76,
+    "end": 1209.76
+  },
+  {
+    "text": "we have monthly spending limits, recent transactions,",
+    "start": 1209.76,
+    "end": 1212.4
+  },
+  {
+    "text": "which are great.",
+    "start": 1212.4,
+    "end": 1213.24
+  },
+  {
+    "text": "I can go to transactions, I can add a transaction,",
+    "start": 1213.24,
+    "end": 1215.36
+  },
+  {
+    "text": "I could do before I can press income,",
+    "start": 1215.36,
+    "end": 1217.12
+  },
+  {
+    "text": "let's say I do 100,000, I can do AI agency.",
+    "start": 1217.12,
+    "end": 1221.04
+  },
+  {
+    "text": "Category will be, let's just do education,",
+    "start": 1221.92,
+    "end": 1224.32
+  },
+  {
+    "text": "I can press save transaction, if I go to dashboard,",
+    "start": 1224.32,
+    "end": 1227.04
+  },
+  {
+    "text": "I can now see that the total balance is 100,000, 4000.",
+    "start": 1227.04,
+    "end": 1230.12
+  },
+  {
+    "text": "So we can see that it did work.",
+    "start": 1230.12,
+    "end": 1231.4
+  },
+  {
+    "text": "In the wallet, we have our cards and for goals,",
+    "start": 1231.4,
+    "end": 1233.88
+  },
+  {
+    "text": "we can set goals as well.",
+    "start": 1233.88,
+    "end": 1235.0
+  },
+  {
+    "text": "In this case, we have a vacation fund,",
+    "start": 1235.0,
+    "end": 1236.36
+  },
+  {
+    "text": "but you can then add more and more goals.",
+    "start": 1236.36,
+    "end": 1237.84
+  },
+  {
+    "text": "Overall, from that one prompt,",
+    "start": 1237.84,
+    "end": 1239.24
+  },
+  {
+    "text": "and there's two pieces of information that we gave it,",
+    "start": 1239.24,
+    "end": 1241.12
+  },
+  {
+    "text": "which is a brand guidelines and the Gemini.md,",
+    "start": 1241.12,
+    "end": 1243.8
+  },
+  {
+    "text": "which is the full system instructions.",
+    "start": 1243.8,
+    "end": 1245.72
+  },
+  {
+    "text": "It was able to build this full working,",
+    "start": 1245.72,
+    "end": 1248.88
+  },
+  {
+    "text": "vibe-quoted app, then we can now host on Versel,",
+    "start": 1248.88,
+    "end": 1252.12
+  },
+  {
+    "text": "so we can now import it into GitHub,",
+    "start": 1252.12,
+    "end": 1254.0
+  },
+  {
+    "text": "and from GitHub, you actually host it on the web using Versel,",
+    "start": 1254.0,
+    "end": 1257.0
+  },
+  {
+    "text": "so that you can actually start using it right away.",
+    "start": 1257.0,
+    "end": 1258.56
+  },
+  {
+    "text": "And now you may be asking yourself,",
+    "start": 1258.56,
+    "end": 1259.8
+  },
+  {
+    "text": "but what if my vibe-quoted app just doesn't work,",
+    "start": 1259.8,
+    "end": 1262.04
+  },
+  {
+    "text": "or maybe it's some feature that I press,",
+    "start": 1262.04,
+    "end": 1264.08
+  },
+  {
+    "text": "it doesn't do what I wanted to do.",
+    "start": 1264.08,
+    "end": 1265.36
+  },
+  {
+    "text": "Well, in this case, let's say we have,",
+    "start": 1265.36,
+    "end": 1267.12
+  },
+  {
+    "text": "welcome back Alex, of course, my name is Null Alex.",
+    "start": 1267.2,
+    "end": 1269.64
+  },
+  {
+    "text": "I can go here to the antiquity, and I can say,",
+    "start": 1269.64,
+    "end": 1273.12
+  },
+  {
+    "text": "hey, on the first page in the dashboard,",
+    "start": 1273.12,
+    "end": 1275.24
+  },
+  {
+    "text": "it says welcome back Alex.",
+    "start": 1275.24,
+    "end": 1278.4
+  },
+  {
+    "text": "My name is Null Alex, my name is Mikael.",
+    "start": 1278.4,
+    "end": 1281.04
+  },
+  {
+    "text": "I got this spelling wrong, but actually it doesn't.",
+    "start": 1281.04,
+    "end": 1282.96
+  },
+  {
+    "text": "So there you go.",
+    "start": 1282.96,
+    "end": 1284.2
+  },
+  {
+    "text": "I'm gonna press go, and now what it should do",
+    "start": 1284.2,
+    "end": 1286.04
+  },
+  {
+    "text": "is it should update the actual app.",
+    "start": 1286.04,
+    "end": 1287.64
+  },
+  {
+    "text": "In this case, if yours is a feature,",
+    "start": 1287.64,
+    "end": 1289.4
+  },
+  {
+    "text": "so if it doesn't add the transactions, you can say,",
+    "start": 1289.4,
+    "end": 1290.92
+  },
+  {
+    "text": "hey, I've tried to add the transactions,",
+    "start": 1290.92,
+    "end": 1292.72
+  },
+  {
+    "text": "it doesn't work, what is it not work?",
+    "start": 1292.72,
+    "end": 1294.4
+  },
+  {
+    "text": "And it will run through the whole process again,",
+    "start": 1294.4,
+    "end": 1296.12
+  },
+  {
+    "text": "it will iterate based on your feedback again,",
+    "start": 1296.12,
+    "end": 1298.24
+  },
+  {
+    "text": "you're editing the actual back query app,",
+    "start": 1298.24,
+    "end": 1300.12
+  },
+  {
+    "text": "to be able to fix it, or you could as well,",
+    "start": 1300.12,
+    "end": 1301.72
+  },
+  {
+    "text": "go to the actual review, go across whatever you doesn't work,",
+    "start": 1301.72,
+    "end": 1304.08
+  },
+  {
+    "text": "so in this case, transactions,",
+    "start": 1304.08,
+    "end": 1305.44
+  },
+  {
+    "text": "and then you can leave a comment, say, hey,",
+    "start": 1305.44,
+    "end": 1307.72
+  },
+  {
+    "text": "transactions doesn't work, and you can add a comment here.",
+    "start": 1307.72,
+    "end": 1312.28
+  },
+  {
+    "text": "And then it will use that comment",
+    "start": 1312.28,
+    "end": 1313.32
+  },
+  {
+    "text": "to be able to make those changes.",
+    "start": 1313.32,
+    "end": 1314.52
+  },
+  {
+    "text": "All right, so after waiting for the change",
+    "start": 1314.52,
+    "end": 1316.48
+  },
+  {
+    "text": "in the dashboard to Mikael, if I go here to the dashboard,",
+    "start": 1316.48,
+    "end": 1319.64
+  },
+  {
+    "text": "I can see that the dashboard changed just a tiny bit",
+    "start": 1319.64,
+    "end": 1322.0
+  },
+  {
+    "text": "from the one that we had before.",
+    "start": 1322.0,
+    "end": 1323.16
+  },
+  {
+    "text": "They added some stuff on the left,",
+    "start": 1323.16,
+    "end": 1324.6
+  },
+  {
+    "text": "they added the, I've been on the right,",
+    "start": 1324.6,
+    "end": 1325.8
+  },
+  {
+    "text": "I think it actually looks better than before,",
+    "start": 1325.8,
+    "end": 1327.08
+  },
+  {
+    "text": "it looks more concrete.",
+    "start": 1327.08,
+    "end": 1329.0
+  },
+  {
+    "text": "And now it made sure that the names is Mikael,",
+    "start": 1329.0,
+    "end": 1331.28
+  },
+  {
+    "text": "and it's not Alex, even down on the cards here,",
+    "start": 1331.28,
+    "end": 1333.44
+  },
+  {
+    "text": "and it's great for us because it actually made it more concrete.",
+    "start": 1333.44,
+    "end": 1336.12
+  },
+  {
+    "text": "But if in case you don't actually like the changes",
+    "start": 1336.12,
+    "end": 1337.84
+  },
+  {
+    "text": "that are made, you can always go back here",
+    "start": 1337.84,
+    "end": 1339.56
+  },
+  {
+    "text": "and you can press this little arrow,",
+    "start": 1339.56,
+    "end": 1341.36
+  },
+  {
+    "text": "which means undo changes up to this point,",
+    "start": 1341.36,
+    "end": 1343.36
+  },
+  {
+    "text": "which basically goes back to the way",
+    "start": 1343.36,
+    "end": 1344.72
+  },
+  {
+    "text": "that the software was before you asked for the change.",
+    "start": 1344.72,
+    "end": 1347.44
+  },
+  {
+    "text": "And the final feature that I want to show you",
+    "start": 1347.44,
+    "end": 1348.76
+  },
+  {
+    "text": "and how to set up is the MCP.",
+    "start": 1348.76,
+    "end": 1350.28
+  },
+  {
+    "text": "Because now I'm back here on a default setting,",
+    "start": 1350.28,
+    "end": 1351.96
+  },
+  {
+    "text": "I can go up here to the MCP servers,",
+    "start": 1351.96,
+    "end": 1354.12
+  },
+  {
+    "text": "I can then go to manage MCP,",
+    "start": 1354.12,
+    "end": 1355.4
+  },
+  {
+    "text": "and now I want to connect N10 to N10 to N2Gravity.",
+    "start": 1355.4,
+    "end": 1357.96
+  },
+  {
+    "text": "Because if I search here N10, nothing actually comes up.",
+    "start": 1357.96,
+    "end": 1361.04
+  },
+  {
+    "text": "So we have to do a,",
+    "start": 1361.04,
+    "end": 1362.08
+  },
+  {
+    "text": "but we call it custom API call,",
+    "start": 1362.08,
+    "end": 1363.68
+  },
+  {
+    "text": "or a custom sort of MCP configuration.",
+    "start": 1363.68,
+    "end": 1366.96
+  },
+  {
+    "text": "Once you get to the manage MCP servers on the top here,",
+    "start": 1366.96,
+    "end": 1369.48
+  },
+  {
+    "text": "you will have this page that looks like this.",
+    "start": 1369.48,
+    "end": 1371.0
+  },
+  {
+    "text": "I want to put this here,",
+    "start": 1371.0,
+    "end": 1372.28
+  },
+  {
+    "text": "and you want to press on the view raw config.",
+    "start": 1372.28,
+    "end": 1375.52
+  },
+  {
+    "text": "Okay, so that you have something that looks like this,",
+    "start": 1375.52,
+    "end": 1377.6
+  },
+  {
+    "text": "which is empty.",
+    "start": 1377.6,
+    "end": 1378.84
+  },
+  {
+    "text": "What you want to do now is you want to go to N10.",
+    "start": 1378.84,
+    "end": 1381.48
+  },
+  {
+    "text": "So let's go here to N10.",
+    "start": 1381.48,
+    "end": 1382.64
+  },
+  {
+    "text": "You want to go down to the settings,",
+    "start": 1383.64,
+    "end": 1386.76
+  },
+  {
+    "text": "and you want to go to MCP access.",
+    "start": 1386.76,
+    "end": 1388.96
+  },
+  {
+    "text": "And you want to make sure that you go to the access token,",
+    "start": 1388.96,
+    "end": 1391.44
+  },
+  {
+    "text": "make sure to refresh the access token,",
+    "start": 1391.44,
+    "end": 1393.72
+  },
+  {
+    "text": "and you can press here,",
+    "start": 1393.72,
+    "end": 1394.64
+  },
+  {
+    "text": "and now you will see the JSON file.",
+    "start": 1394.64,
+    "end": 1396.28
+  },
+  {
+    "text": "Make sure not to share the JSON file with anyone,",
+    "start": 1396.28,
+    "end": 1398.48
+  },
+  {
+    "text": "because then you'll be able to use your account.",
+    "start": 1398.48,
+    "end": 1400.4
+  },
+  {
+    "text": "I can copy this, I can then bring it back,",
+    "start": 1400.4,
+    "end": 1402.64
+  },
+  {
+    "text": "I can paste it here,",
+    "start": 1402.64,
+    "end": 1403.56
+  },
+  {
+    "text": "and now I can go to file save.",
+    "start": 1403.56,
+    "end": 1406.44
+  },
+  {
+    "text": "And if I go to manage MCPs,",
+    "start": 1406.44,
+    "end": 1408.24
+  },
+  {
+    "text": "I can refresh the MCPs,",
+    "start": 1408.24,
+    "end": 1410.12
+  },
+  {
+    "text": "and I should be able to see the N10 MCP connected to our account.",
+    "start": 1410.12,
+    "end": 1413.28
+  },
+  {
+    "text": "Fast, quick, and easy.",
+    "start": 1413.28,
+    "end": 1414.28
+  },
+  {
+    "text": "Now, what does this actually do?",
+    "start": 1414.28,
+    "end": 1415.44
+  },
+  {
+    "text": "Well, when you're making the vibe coded apps,",
+    "start": 1415.44,
+    "end": 1417.12
+  },
+  {
+    "text": "or vibe coded anything,",
+    "start": 1417.12,
+    "end": 1418.44
+  },
+  {
+    "text": "you can now connect,",
+    "start": 1418.44,
+    "end": 1419.64
+  },
+  {
+    "text": "so you can tune into N10,",
+    "start": 1419.64,
+    "end": 1421.2
+  },
+  {
+    "text": "to receive data,",
+    "start": 1421.2,
+    "end": 1422.16
+  },
+  {
+    "text": "or to actually send data.",
+    "start": 1422.16,
+    "end": 1424.08
+  },
+  {
+    "text": "For whatever reason you want it to.",
+    "start": 1424.08,
+    "end": 1425.24
+  },
+  {
+    "text": "In case you wanted to build an automation,",
+    "start": 1425.24,
+    "end": 1427.08
+  },
+  {
+    "text": "I run any sort of app that you're building.",
+    "start": 1427.08,
+    "end": 1428.6
+  },
+  {
+    "text": "So as I mentioned before,",
+    "start": 1428.6,
+    "end": 1429.6
+  },
+  {
+    "text": "I'm going to leave all the resources",
+    "start": 1429.6,
+    "end": 1431.04
+  },
+  {
+    "text": "in the second link down below,",
+    "start": 1431.04,
+    "end": 1432.2
+  },
+  {
+    "text": "the actual prompts that I use to make the vibe coded apps.",
+    "start": 1432.2,
+    "end": 1434.48
+  },
+  {
+    "text": "You can copy and paste them for yourself,",
+    "start": 1434.48,
+    "end": 1436.12
+  },
+  {
+    "text": "in my free school community.",
+    "start": 1436.12,
+    "end": 1437.52
+  },
+  {
+    "text": "And now I hope you understand",
+    "start": 1437.52,
+    "end": 1438.76
+  },
+  {
+    "text": "the anti-gravity, at least the basics and the fundamentals,",
+    "start": 1438.76,
+    "end": 1441.0
+  },
+  {
+    "text": "but also how to build a vibe coded app step by step,",
+    "start": 1441.0,
+    "end": 1444.4
+  },
+  {
+    "text": "which means that you're now ahead of most people",
+    "start": 1444.4,
+    "end": 1446.08
+  },
+  {
+    "text": "who are using these kind of software.",
+    "start": 1446.08,
+    "end": 1447.52
+  },
+  {
+    "text": "And if you're looking to work with me one to one,",
+    "start": 1447.52,
+    "end": 1449.32
+  },
+  {
+    "text": "to be able to start your AAC,",
+    "start": 1449.32,
+    "end": 1451.04
+  },
+  {
+    "text": "then left the link down below,",
+    "start": 1451.04,
+    "end": 1452.04
+  },
+  {
+    "text": "which is a quick video walking you through exactly",
+    "start": 1452.04,
+    "end": 1454.24
+  },
+  {
+    "text": "the details of how it works.",
+    "start": 1454.24,
+    "end": 1455.6
+  },
+  {
+    "text": "And check out this video up here,",
+    "start": 1455.6,
+    "end": 1456.64
+  },
+  {
+    "text": "where I show you exactly how you can build autonomous AACents",
+    "start": 1456.64,
+    "end": 1459.76
+  },
+  {
+    "text": "and workflows just by using the one and only Cloud Code.",
+    "start": 1459.76,
+    "end": 1463.08
+  },
+  {
+    "text": "With that being said,",
+    "start": 1463.08,
+    "end": 1464.08
+  },
+  {
+    "text": "I hope you found value from this video,",
+    "start": 1464.08,
+    "end": 1465.8
+  },
+  {
+    "text": "and I'll see you in the next one.",
+    "start": 1465.8,
+    "end": 1467.4
+  }
+]
